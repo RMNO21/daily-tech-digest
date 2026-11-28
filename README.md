@@ -12,21 +12,22 @@ An automated **Tech & AI News Digest** that aggregates top trending discussions 
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) | ⭐ 122 | 💬 110 | [HN Thread](https://news.ycombinator.com/item?id=50643158) |
-| **2** | [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer) | ⭐ 330 | 💬 176 | [HN Thread](https://news.ycombinator.com/item?id=50668145) |
-| **3** | [Convex skills send the user's app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64) | ⭐ 161 | 💬 51 | [HN Thread](https://news.ycombinator.com/item?id=50669765) |
-| **4** | [Citroën Hydraulic System](https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html) | ⭐ 70 | 💬 28 | [HN Thread](https://news.ycombinator.com/item?id=50662313) |
-| **5** | [Michael Nielsen took down his book on neural nets](https://twitter.com/michael_nielsen/status/2126359767362748777) | ⭐ 226 | 💬 136 | [HN Thread](https://news.ycombinator.com/item?id=50670757) |
-| **6** | [The AT&T Unix PC (3B1) VM](https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/) | ⭐ 30 | 💬 5 | [HN Thread](https://news.ycombinator.com/item?id=50670841) |
-| **7** | [Show HN: bouncemarket – a live prediction market game for a bouncing ball](https://bouncemarket.minhanhday.com/) | ⭐ 299 | 💬 92 | [HN Thread](https://news.ycombinator.com/item?id=50667726) |
-| **8** | [False computer-checked proofs](https://cr.yp.to/proofs/falseccp.html) | ⭐ 143 | 💬 66 | [HN Thread](https://news.ycombinator.com/item?id=50667989) |
-| **9** | [First images of the impact of DART asteroid deflection experiment](https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/) | ⭐ 165 | 💬 52 | [HN Thread](https://news.ycombinator.com/item?id=50657392) |
-| **10** | [Show HN: DragDropMath – Learn math by feel](https://dragdropmath.com/) | ⭐ 60 | 💬 15 | [HN Thread](https://news.ycombinator.com/item?id=50669673) |
+| **1** | [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html) | ⭐ 351 | 💬 78 | [HN Thread](https://news.ycombinator.com/item?id=50680168) |
+| **2** | [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) | ⭐ 73 | 💬 35 | [HN Thread](https://news.ycombinator.com/item?id=50681509) |
+| **3** | [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) | ⭐ 804 | 💬 349 | [HN Thread](https://news.ycombinator.com/item?id=50676723) |
+| **4** | [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/) | ⭐ 143 | 💬 49 | [HN Thread](https://news.ycombinator.com/item?id=50679708) |
+| **5** | [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html) | ⭐ 818 | 💬 277 | [HN Thread](https://news.ycombinator.com/item?id=50676390) |
+| **6** | [5.0 Earthquake West of LA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive) | ⭐ 81 | 💬 33 | [HN Thread](https://news.ycombinator.com/item?id=50680175) |
+| **7** | [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) | ⭐ 19 | 💬 2 | [HN Thread](https://news.ycombinator.com/item?id=50681616) |
+| **8** | [Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles](https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive) | ⭐ 27 | 💬 7 | [HN Thread](https://news.ycombinator.com/item?id=50637487) |
+| **9** | [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/) | ⭐ 217 | 💬 61 | [HN Thread](https://news.ycombinator.com/item?id=50676752) |
+| **10** | [Silently degrading the model's capabilities IS sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) | ⭐ 385 | 💬 138 | [HN Thread](https://news.ycombinator.com/item?id=50678901) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-11-28](archive/2026-11-28.md)
 - 📅 [2026-11-27](archive/2026-11-27.md)
 - 📅 [2026-11-26](archive/2026-11-26.md)
 - 📅 [2026-11-23](archive/2026-11-23.md)
@@ -40,9 +41,8 @@ An automated **Tech & AI News Digest** that aggregates top trending discussions 
 - 📅 [2026-11-14](archive/2026-11-14.md)
 - 📅 [2026-11-11](archive/2026-11-11.md)
 - 📅 [2026-11-10](archive/2026-11-10.md)
-- 📅 [2026-11-09](archive/2026-11-09.md)
 
-*... and [80 older editions in the archive folder](archive/)*
+*... and [81 older editions in the archive folder](archive/)*
 
 ---
 
