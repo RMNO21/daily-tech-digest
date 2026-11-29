@@ -12,21 +12,22 @@ An automated **Tech & AI News Digest** that aggregates top trending discussions 
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html) | ⭐ 351 | 💬 78 | [HN Thread](https://news.ycombinator.com/item?id=50680168) |
-| **2** | [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) | ⭐ 73 | 💬 35 | [HN Thread](https://news.ycombinator.com/item?id=50681509) |
-| **3** | [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) | ⭐ 804 | 💬 349 | [HN Thread](https://news.ycombinator.com/item?id=50676723) |
-| **4** | [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/) | ⭐ 143 | 💬 49 | [HN Thread](https://news.ycombinator.com/item?id=50679708) |
-| **5** | [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html) | ⭐ 818 | 💬 277 | [HN Thread](https://news.ycombinator.com/item?id=50676390) |
-| **6** | [5.0 Earthquake West of LA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive) | ⭐ 81 | 💬 33 | [HN Thread](https://news.ycombinator.com/item?id=50680175) |
-| **7** | [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) | ⭐ 19 | 💬 2 | [HN Thread](https://news.ycombinator.com/item?id=50681616) |
-| **8** | [Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles](https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive) | ⭐ 27 | 💬 7 | [HN Thread](https://news.ycombinator.com/item?id=50637487) |
-| **9** | [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/) | ⭐ 217 | 💬 61 | [HN Thread](https://news.ycombinator.com/item?id=50676752) |
-| **10** | [Silently degrading the model's capabilities IS sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) | ⭐ 385 | 💬 138 | [HN Thread](https://news.ycombinator.com/item?id=50678901) |
+| **1** | [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) | ⭐ 118 | 💬 44 | [HN Thread](https://news.ycombinator.com/item?id=50689903) |
+| **2** | [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) | ⭐ 111 | 💬 26 | [HN Thread](https://news.ycombinator.com/item?id=50689816) |
+| **3** | [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) | ⭐ 54 | 💬 7 | [HN Thread](https://news.ycombinator.com/item?id=50690685) |
+| **4** | [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) | ⭐ 68 | 💬 28 | [HN Thread](https://news.ycombinator.com/item?id=50690043) |
+| **5** | [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) | ⭐ 505 | 💬 256 | [HN Thread](https://news.ycombinator.com/item?id=50686688) |
+| **6** | [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html) | ⭐ 39 | 💬 14 | [HN Thread](https://news.ycombinator.com/item?id=50689469) |
+| **7** | [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) | ⭐ 154 | 💬 60 | [HN Thread](https://news.ycombinator.com/item?id=50687448) |
+| **8** | [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas) | ⭐ 117 | 💬 11 | [HN Thread](https://news.ycombinator.com/item?id=50678242) |
+| **9** | [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) | ⭐ 145 | 💬 34 | [HN Thread](https://news.ycombinator.com/item?id=50689389) |
+| **10** | [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) | ⭐ 245 | 💬 77 | [HN Thread](https://news.ycombinator.com/item?id=50687538) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-11-29](archive/2026-11-29.md)
 - 📅 [2026-11-28](archive/2026-11-28.md)
 - 📅 [2026-11-27](archive/2026-11-27.md)
 - 📅 [2026-11-26](archive/2026-11-26.md)
@@ -40,9 +41,8 @@ An automated **Tech & AI News Digest** that aggregates top trending discussions 
 - 📅 [2026-11-15](archive/2026-11-15.md)
 - 📅 [2026-11-14](archive/2026-11-14.md)
 - 📅 [2026-11-11](archive/2026-11-11.md)
-- 📅 [2026-11-10](archive/2026-11-10.md)
 
-*... and [81 older editions in the archive folder](archive/)*
+*... and [82 older editions in the archive folder](archive/)*
 
 ---
 
