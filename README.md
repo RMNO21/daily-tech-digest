@@ -9,9 +9,12 @@ An automated **Tech & AI News Digest** that aggregates top trending discussions 
 ---
 
 
-<p align="center">
-  <img src="assets/pipeline.svg" alt="Daily Tech &amp; AI Digest Pipeline" width="92%" />
-</p>
+```mermaid
+flowchart LR
+    A[GitHub Actions Cron<br/>daily-digest.yml] --> B[scraper.py<br/>Hacker News API]
+    B --> C[Markdown Generator<br/>archive/ &amp; README.md]
+    C --> D[Auto-Commit &amp; Sync]
+```
 
 ## 🚀 Latest News
 
