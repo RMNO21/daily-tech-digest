@@ -8,7 +8,6 @@ An automated **Tech & AI News Digest** that aggregates top trending discussions 
 
 ---
 
-
 ```mermaid
 flowchart LR
     A[GitHub Actions Cron<br/>daily-digest.yml] --> B[scraper.py<br/>Hacker News API]
@@ -20,21 +19,22 @@ flowchart LR
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) | ⭐ 118 | 💬 44 | [HN Thread](https://news.ycombinator.com/item?id=50689903) |
-| **2** | [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) | ⭐ 111 | 💬 26 | [HN Thread](https://news.ycombinator.com/item?id=50689816) |
-| **3** | [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) | ⭐ 54 | 💬 7 | [HN Thread](https://news.ycombinator.com/item?id=50690685) |
-| **4** | [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) | ⭐ 68 | 💬 28 | [HN Thread](https://news.ycombinator.com/item?id=50690043) |
-| **5** | [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) | ⭐ 505 | 💬 256 | [HN Thread](https://news.ycombinator.com/item?id=50686688) |
-| **6** | [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html) | ⭐ 39 | 💬 14 | [HN Thread](https://news.ycombinator.com/item?id=50689469) |
-| **7** | [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) | ⭐ 154 | 💬 60 | [HN Thread](https://news.ycombinator.com/item?id=50687448) |
-| **8** | [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas) | ⭐ 117 | 💬 11 | [HN Thread](https://news.ycombinator.com/item?id=50678242) |
-| **9** | [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) | ⭐ 145 | 💬 34 | [HN Thread](https://news.ycombinator.com/item?id=50689389) |
-| **10** | [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) | ⭐ 245 | 💬 77 | [HN Thread](https://news.ycombinator.com/item?id=50687538) |
+| **1** | [Advent of Code 2026](https://adventofcode.com/) | ⭐ 199 | 💬 440 | [HN Thread](https://news.ycombinator.com/item?id=50698717) |
+| **2** | [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) | ⭐ 416 | 💬 194 | [HN Thread](https://news.ycombinator.com/item?id=50718402) |
+| **3** | [Michael Caine has died](https://deadline.com/2026/12/michael-caine-dead-2-1237237066/) | ⭐ 263 | 💬 118 | [HN Thread](https://news.ycombinator.com/item?id=50717648) |
+| **4** | [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live) | ⭐ 96 | 💬 34 | [HN Thread](https://news.ycombinator.com/item?id=50719485) |
+| **5** | [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0) | ⭐ 280 | 💬 64 | [HN Thread](https://news.ycombinator.com/item?id=50717444) |
+| **6** | [Cryptopocalypse](https://www.argmin.net/p/cryptopocalypse) | ⭐ 357 | 💬 199 | [HN Thread](https://news.ycombinator.com/item?id=50716305) |
+| **7** | [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) | ⭐ 265 | 💬 113 | [HN Thread](https://news.ycombinator.com/item?id=50717029) |
+| **8** | [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) | ⭐ 122 | 💬 25 | [HN Thread](https://news.ycombinator.com/item?id=50717614) |
+| **9** | [TCP/IP over the air with LinHT](https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/) | ⭐ 60 | 💬 9 | [HN Thread](https://news.ycombinator.com/item?id=50687515) |
+| **10** | [Micromorts – visualizing your chances of dying doing everyday activities](https://hugo0.com/micromorts) | ⭐ 250 | 💬 136 | [HN Thread](https://news.ycombinator.com/item?id=50715275) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-01](archive/2026-12-01.md)
 - 📅 [2026-11-29](archive/2026-11-29.md)
 - 📅 [2026-11-28](archive/2026-11-28.md)
 - 📅 [2026-11-27](archive/2026-11-27.md)
@@ -48,9 +48,8 @@ flowchart LR
 - 📅 [2026-11-16](archive/2026-11-16.md)
 - 📅 [2026-11-15](archive/2026-11-15.md)
 - 📅 [2026-11-14](archive/2026-11-14.md)
-- 📅 [2026-11-11](archive/2026-11-11.md)
 
-*... and [82 older editions in the archive folder](archive/)*
+*... and [83 older editions in the archive folder](archive/)*
 
 ---
 
