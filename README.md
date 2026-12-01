@@ -8,6 +8,11 @@ An automated **Tech & AI News Digest** that aggregates top trending discussions 
 
 ---
 
+
+<p align="center">
+  <img src="assets/pipeline.svg" alt="Daily Tech &amp; AI Digest Pipeline" width="92%" />
+</p>
+
 ## 🚀 Latest News
 
 | # | Story | Points | Comments | Discussion |
