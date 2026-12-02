@@ -168,16 +168,21 @@ def generate_readme(today: str, stories: list, archive_files: list) -> str:
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.x](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://python.org)
 
-An automated **Tech & AI News Digest** that aggregates top trending discussions and articles from the developer community and maintains an organized history archive.
+Keeping up with fast-moving tech and AI news means constantly checking feeds and losing track of past discussions—**daily-tech-digest** solves this by automatically curating the top Hacker News stories into a clean, GitHub-native daily briefing with a permanent Markdown archive.
+
+- **Automated Daily Sync:** Runs on a scheduled GitHub Actions workflow (`daily-digest.yml`) so the front page stays fresh with zero manual effort.
+- **Zero-Dependency Engine:** Built with the pure Python standard library (`scraper.py`)—no `pip install`, no API keys, and no external databases.
+- **Permanent Markdown Archive:** Saves dated snapshots in `archive/YYYY-MM-DD.md` so you can search, link, or revisit past trends anytime.
+- **Direct Discussion Context:** Pairs every story with live points, comment counts, and one-click access to the Hacker News thread.
+- **Fork-and-Customize Ready:** Fork the repo, adjust `TOP_STORIES_COUNT` or the cron schedule, and run your own personal digest in minutes.
 
 ---
 
-```mermaid
-flowchart LR
-    A[GitHub Actions Cron<br/>daily-digest.yml] --> B[scraper.py<br/>Hacker News API]
-    B --> C[Markdown Generator<br/>archive/ &amp; README.md]
-    C --> D[Auto-Commit &amp; Sync]
-```
+## 👀 Preview
+
+![Daily Tech Digest Preview](assets/demo-preview.png)
+
+---
 
 ## 🚀 Latest News
 
@@ -193,24 +198,47 @@ flowchart LR
 
 ---
 
+## ✨ Why Daily Tech Digest?
+
+| | **daily-tech-digest** | Typical Newsletters & Aggregators |
+|:---|:---|:---|
+| **Format** | 100% GitHub-native Markdown | Inbox clutter, web apps, or paywalls |
+| **Dependencies** | Pure Python stdlib (zero packages) | Heavy scrapers, DBs, or paid APIs |
+| **History** | Version-controlled `archive/` in Git | Ephemeral feeds that disappear |
+| **Customization** | Single ~270-line script (`scraper.py`) | Locked-in SaaS algorithms |
+
+---
+
+## 🧭 Quick Start (First-Time Visitors)
+
+### Option A: Just Reading?
+- Browse **Latest News** above for today's top 10 stories, or explore historical snapshots in [`archive/`](archive/).
+- **Star** or **Watch** the repository to follow daily updates directly from your GitHub feed.
+
+### Option B: Host Your Own Digest (2 Minutes)
+1. **Fork** this repository to your GitHub account.
+2. Open the **Actions** tab in your fork and enable workflows (so `daily-digest.yml` runs on schedule).
+3. *(Optional)* Customize `TOP_STORIES_COUNT` or `ARCHIVE_DIR` in `scraper.py`.
+
+### Run Locally
+```bash
+# 1. Clone the repository
+git clone https://github.com/RMNO21/daily-tech-digest.git
+cd daily-tech-digest
+
+# 2. Run the scraper (Zero dependencies, pure Python 3.x)
+python scraper.py --force
+```
+
+---
+
 ## ⚙️ How It Works
 
-```
-┌───────────────────────────────┐
-│ GitHub Actions Automation     │
-└──────────────┬────────────────┘
-               ▼
-┌───────────────────────────────┐
-│ scraper.py (Hacker News API)  │ Fetches Top Tech & AI Stories
-└──────────────┬────────────────┘
-               ▼
-┌───────────────────────────────┐
-│ Markdown Generator            │ Updates archive/ & README.md
-└──────────────┬────────────────┘
-               ▼
-┌───────────────────────────────┐
-│ Repository Sync               │ Preserves news records
-└───────────────────────────────┘
+```mermaid
+flowchart LR
+    A[GitHub Actions Cron<br/>daily-digest.yml] --> B[scraper.py<br/>Hacker News API]
+    B --> C[Markdown Generator<br/>archive/ &amp; README.md]
+    C --> D[Auto-Commit &amp; Sync]
 ```
 
 1. **Workflow Trigger:** Automated GitHub Actions workflow executes on schedule and supports manual triggers.
@@ -220,16 +248,14 @@ flowchart LR
 
 ---
 
-## 🛠️ Local Development & Testing
+## 🤝 Contributing & Feedback
 
-```bash
-# 1. Clone repository
-git clone https://github.com/RMNO21/daily-tech-digest.git
-cd daily-tech-digest
+Contributions, ideas, and feedback are always welcome!
 
-# 2. Run scraper (Zero dependencies, pure Python standard library)
-python scraper.py --force
-```
+- **Found a bug?** [Open a Bug Report](https://github.com/RMNO21/daily-tech-digest/issues/new?template=bug_report.yml)
+- **Have an idea?** [Request a Feature or New Source](https://github.com/RMNO21/daily-tech-digest/issues/new?template=feature_request.yml)
+- **Want to contribute code?** Check out [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
+- **Good first ideas:** Add topic/AI keyword filtering, support additional feeds (e.g., Lobste.rs, arXiv), or export an RSS/JSON feed alongside Markdown.
 
 ---
 

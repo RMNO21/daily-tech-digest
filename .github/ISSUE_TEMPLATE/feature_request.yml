@@ -1,0 +1,20 @@
+name: Feature Request
+description: Suggest a new feature, news source, or improvement for daily-tech-digest
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Idea
+      description: What problem would this solve, or what improvement would you like to see?
+      placeholder: e.g., Add support for Lobste.rs or topic filtering...
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: How do you envision this working?
+    validations:
+      required: false
