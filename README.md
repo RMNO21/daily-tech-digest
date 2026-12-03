@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Advent of Code 2026](https://adventofcode.com/) | ⭐ 199 | 💬 440 | [HN Thread](https://news.ycombinator.com/item?id=50698717) |
-| **2** | [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) | ⭐ 416 | 💬 194 | [HN Thread](https://news.ycombinator.com/item?id=50718402) |
-| **3** | [Michael Caine has died](https://deadline.com/2026/12/michael-caine-dead-2-1237237066/) | ⭐ 263 | 💬 118 | [HN Thread](https://news.ycombinator.com/item?id=50717648) |
-| **4** | [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live) | ⭐ 96 | 💬 34 | [HN Thread](https://news.ycombinator.com/item?id=50719485) |
-| **5** | [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0) | ⭐ 280 | 💬 64 | [HN Thread](https://news.ycombinator.com/item?id=50717444) |
-| **6** | [Cryptopocalypse](https://www.argmin.net/p/cryptopocalypse) | ⭐ 357 | 💬 199 | [HN Thread](https://news.ycombinator.com/item?id=50716305) |
-| **7** | [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) | ⭐ 265 | 💬 113 | [HN Thread](https://news.ycombinator.com/item?id=50717029) |
-| **8** | [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) | ⭐ 122 | 💬 25 | [HN Thread](https://news.ycombinator.com/item?id=50717614) |
-| **9** | [TCP/IP over the air with LinHT](https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/) | ⭐ 60 | 💬 9 | [HN Thread](https://news.ycombinator.com/item?id=50687515) |
-| **10** | [Micromorts – visualizing your chances of dying doing everyday activities](https://hugo0.com/micromorts) | ⭐ 250 | 💬 136 | [HN Thread](https://news.ycombinator.com/item?id=50715275) |
+| **1** | [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) | ⭐ 222 | 💬 31 | [HN Thread](https://news.ycombinator.com/item?id=50749376) |
+| **2** | [Laravel for COBOL](https://github.com/pihedy/laravel-cobol) | ⭐ 205 | 💬 83 | [HN Thread](https://news.ycombinator.com/item?id=50748433) |
+| **3** | [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) | ⭐ 195 | 💬 151 | [HN Thread](https://news.ycombinator.com/item?id=50748168) |
+| **4** | [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) | ⭐ 599 | 💬 312 | [HN Thread](https://news.ycombinator.com/item?id=50744609) |
+| **5** | [Introducing MiniMax M4](https://github.com/MiniMax-AI/MiniMax-M4) | ⭐ 224 | 💬 72 | [HN Thread](https://news.ycombinator.com/item?id=50747624) |
+| **6** | [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) | ⭐ 135 | 💬 58 | [HN Thread](https://news.ycombinator.com/item?id=50749139) |
+| **7** | [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) | ⭐ 21 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=50750276) |
+| **8** | [Steller's sea cow: First historical extinction of a marine mammal at human hands](https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html) | ⭐ 84 | 💬 20 | [HN Thread](https://news.ycombinator.com/item?id=50713045) |
+| **9** | [Launching S3 Wormhole](https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html) | ⭐ 68 | 💬 11 | [HN Thread](https://news.ycombinator.com/item?id=50736311) |
+| **10** | [This Lady Is Hitting Every Shop in NYC (2024)](https://annekadet.substack.com/p/locavore) | ⭐ 38 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=50702816) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-03](archive/2026-12-03.md)
 - 📅 [2026-12-01](archive/2026-12-01.md)
 - 📅 [2026-11-29](archive/2026-11-29.md)
 - 📅 [2026-11-28](archive/2026-11-28.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-11-17](archive/2026-11-17.md)
 - 📅 [2026-11-16](archive/2026-11-16.md)
 - 📅 [2026-11-15](archive/2026-11-15.md)
-- 📅 [2026-11-14](archive/2026-11-14.md)
 
-*... and [83 older editions in the archive folder](archive/)*
+*... and [84 older editions in the archive folder](archive/)*
 
 ---
 
