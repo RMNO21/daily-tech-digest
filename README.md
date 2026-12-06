@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) | ⭐ 232 | 💬 69 | [HN Thread](https://news.ycombinator.com/item?id=50770970) |
-| **2** | [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) | ⭐ 611 | 💬 289 | [HN Thread](https://news.ycombinator.com/item?id=50768834) |
-| **3** | [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/) | ⭐ 118 | 💬 34 | [HN Thread](https://news.ycombinator.com/item?id=50770393) |
-| **4** | [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f) | ⭐ 119 | 💬 48 | [HN Thread](https://news.ycombinator.com/item?id=50770294) |
-| **5** | [Making cement in seconds just needs a big microwave](https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/) | ⭐ 31 | 💬 11 | [HN Thread](https://news.ycombinator.com/item?id=50723145) |
-| **6** | [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278) | ⭐ 30 | 💬 2 | [HN Thread](https://news.ycombinator.com/item?id=50771319) |
-| **7** | [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) | ⭐ 901 | 💬 619 | [HN Thread](https://news.ycombinator.com/item?id=50762585) |
-| **8** | [NSA, NIST, and post-quantum cryptography](https://blog.cr.yp.to/20220805-nsa.html) | ⭐ 96 | 💬 10 | [HN Thread](https://news.ycombinator.com/item?id=50770896) |
-| **9** | [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench) | ⭐ 134 | 💬 92 | [HN Thread](https://news.ycombinator.com/item?id=50769052) |
-| **10** | [FreeHand](https://microsoft.github.io/FreeHand/) | ⭐ 61 | 💬 31 | [HN Thread](https://news.ycombinator.com/item?id=50770612) |
+| **1** | [Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) | ⭐ 539 | 💬 185 | [HN Thread](https://news.ycombinator.com/item?id=50784883) |
+| **2** | [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) | ⭐ 199 | 💬 29 | [HN Thread](https://news.ycombinator.com/item?id=50785014) |
+| **3** | [How fast can you break an elliptic curve?](https://ecdlp.live/) | ⭐ 80 | 💬 19 | [HN Thread](https://news.ycombinator.com/item?id=50785772) |
+| **4** | [I Randomly Started Caring About Coconut Water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html) | ⭐ 90 | 💬 55 | [HN Thread](https://news.ycombinator.com/item?id=50716851) |
+| **5** | [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/) | ⭐ 128 | 💬 68 | [HN Thread](https://news.ycombinator.com/item?id=50784058) |
+| **6** | [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | ⭐ 408 | 💬 178 | [HN Thread](https://news.ycombinator.com/item?id=50783703) |
+| **7** | [Using Kindle Paperwhite first gen (5th gen) in 2026](https://issei.space/blog/kindle-paperwhite-5th-gen-2026/) | ⭐ 39 | 💬 26 | [HN Thread](https://news.ycombinator.com/item?id=50785178) |
+| **8** | [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) | ⭐ 36 | 💬 9 | [HN Thread](https://news.ycombinator.com/item?id=50785466) |
+| **9** | [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria) | ⭐ 226 | 💬 75 | [HN Thread](https://news.ycombinator.com/item?id=50716565) |
+| **10** | [US home prices: record highs in dollars, but not after inflation](https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/) | ⭐ 17 | 💬 21 | [HN Thread](https://news.ycombinator.com/item?id=50785433) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-06](archive/2026-12-06.md)
 - 📅 [2026-12-05](archive/2026-12-05.md)
 - 📅 [2026-12-03](archive/2026-12-03.md)
 - 📅 [2026-12-01](archive/2026-12-01.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-11-19](archive/2026-11-19.md)
 - 📅 [2026-11-18](archive/2026-11-18.md)
 - 📅 [2026-11-17](archive/2026-11-17.md)
-- 📅 [2026-11-16](archive/2026-11-16.md)
 
-*... and [85 older editions in the archive folder](archive/)*
+*... and [86 older editions in the archive folder](archive/)*
 
 ---
 
