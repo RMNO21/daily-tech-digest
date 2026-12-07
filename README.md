@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) | ⭐ 539 | 💬 185 | [HN Thread](https://news.ycombinator.com/item?id=50784883) |
-| **2** | [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) | ⭐ 199 | 💬 29 | [HN Thread](https://news.ycombinator.com/item?id=50785014) |
-| **3** | [How fast can you break an elliptic curve?](https://ecdlp.live/) | ⭐ 80 | 💬 19 | [HN Thread](https://news.ycombinator.com/item?id=50785772) |
-| **4** | [I Randomly Started Caring About Coconut Water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html) | ⭐ 90 | 💬 55 | [HN Thread](https://news.ycombinator.com/item?id=50716851) |
-| **5** | [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/) | ⭐ 128 | 💬 68 | [HN Thread](https://news.ycombinator.com/item?id=50784058) |
-| **6** | [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | ⭐ 408 | 💬 178 | [HN Thread](https://news.ycombinator.com/item?id=50783703) |
-| **7** | [Using Kindle Paperwhite first gen (5th gen) in 2026](https://issei.space/blog/kindle-paperwhite-5th-gen-2026/) | ⭐ 39 | 💬 26 | [HN Thread](https://news.ycombinator.com/item?id=50785178) |
-| **8** | [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) | ⭐ 36 | 💬 9 | [HN Thread](https://news.ycombinator.com/item?id=50785466) |
-| **9** | [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria) | ⭐ 226 | 💬 75 | [HN Thread](https://news.ycombinator.com/item?id=50716565) |
-| **10** | [US home prices: record highs in dollars, but not after inflation](https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/) | ⭐ 17 | 💬 21 | [HN Thread](https://news.ycombinator.com/item?id=50785433) |
+| **1** | [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/) | ⭐ 307 | 💬 85 | [HN Thread](https://news.ycombinator.com/item?id=50753954) |
+| **2** | [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) | ⭐ 932 | 💬 323 | [HN Thread](https://news.ycombinator.com/item?id=50784883) |
+| **3** | [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3) | ⭐ 166 | 💬 98 | [HN Thread](https://news.ycombinator.com/item?id=50790663) |
+| **4** | [Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s](https://www.doubleai.com/research/gb300-speed-on-b200-hardware) | ⭐ 28 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=50792703) |
+| **5** | [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the) | ⭐ 170 | 💬 124 | [HN Thread](https://news.ycombinator.com/item?id=50790598) |
+| **6** | [No Internet, No Problem: LoRA for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) | ⭐ 11 | 💬 1 | [HN Thread](https://news.ycombinator.com/item?id=50793627) |
+| **7** | [When your kids cut snowflakes this December, teach them prime factorization](https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/) | ⭐ 9 | 💬 3 | [HN Thread](https://news.ycombinator.com/item?id=50724117) |
+| **8** | [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) | ⭐ 352 | 💬 350 | [HN Thread](https://news.ycombinator.com/item?id=50787397) |
+| **9** | [Visited Links Are Purple](https://dbushell.com/2026/11/16/visited-links/) | ⭐ 123 | 💬 53 | [HN Thread](https://news.ycombinator.com/item?id=50760568) |
+| **10** | [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/) | ⭐ 532 | 💬 112 | [HN Thread](https://news.ycombinator.com/item?id=50790743) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-07](archive/2026-12-07.md)
 - 📅 [2026-12-06](archive/2026-12-06.md)
 - 📅 [2026-12-05](archive/2026-12-05.md)
 - 📅 [2026-12-03](archive/2026-12-03.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-11-21](archive/2026-11-21.md)
 - 📅 [2026-11-19](archive/2026-11-19.md)
 - 📅 [2026-11-18](archive/2026-11-18.md)
-- 📅 [2026-11-17](archive/2026-11-17.md)
 
-*... and [86 older editions in the archive folder](archive/)*
+*... and [87 older editions in the archive folder](archive/)*
 
 ---
 
