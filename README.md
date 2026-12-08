@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/) | ⭐ 307 | 💬 85 | [HN Thread](https://news.ycombinator.com/item?id=50753954) |
-| **2** | [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) | ⭐ 932 | 💬 323 | [HN Thread](https://news.ycombinator.com/item?id=50784883) |
-| **3** | [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3) | ⭐ 166 | 💬 98 | [HN Thread](https://news.ycombinator.com/item?id=50790663) |
-| **4** | [Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s](https://www.doubleai.com/research/gb300-speed-on-b200-hardware) | ⭐ 28 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=50792703) |
-| **5** | [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the) | ⭐ 170 | 💬 124 | [HN Thread](https://news.ycombinator.com/item?id=50790598) |
-| **6** | [No Internet, No Problem: LoRA for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) | ⭐ 11 | 💬 1 | [HN Thread](https://news.ycombinator.com/item?id=50793627) |
-| **7** | [When your kids cut snowflakes this December, teach them prime factorization](https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/) | ⭐ 9 | 💬 3 | [HN Thread](https://news.ycombinator.com/item?id=50724117) |
-| **8** | [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) | ⭐ 352 | 💬 350 | [HN Thread](https://news.ycombinator.com/item?id=50787397) |
-| **9** | [Visited Links Are Purple](https://dbushell.com/2026/11/16/visited-links/) | ⭐ 123 | 💬 53 | [HN Thread](https://news.ycombinator.com/item?id=50760568) |
-| **10** | [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/) | ⭐ 532 | 💬 112 | [HN Thread](https://news.ycombinator.com/item?id=50790743) |
+| **1** | [HashiCorp Has Been Breached](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) | ⭐ 103 | 💬 16 | [HN Thread](https://news.ycombinator.com/item?id=50807594) |
+| **2** | ['War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down](https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en) | ⭐ 38 | 💬 18 | [HN Thread](https://news.ycombinator.com/item?id=50807349) |
+| **3** | [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) | ⭐ 662 | 💬 101 | [HN Thread](https://news.ycombinator.com/item?id=50805617) |
+| **4** | [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) | ⭐ 1129 | 💬 130 | [HN Thread](https://news.ycombinator.com/item?id=50798828) |
+| **5** | [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) | ⭐ 666 | 💬 154 | [HN Thread](https://news.ycombinator.com/item?id=50800677) |
+| **6** | [Nokia Composer in 512 Bytes](https://zserge.com/posts/nokia/) | ⭐ 36 | 💬 9 | [HN Thread](https://news.ycombinator.com/item?id=50783076) |
+| **7** | [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) | ⭐ 807 | 💬 703 | [HN Thread](https://news.ycombinator.com/item?id=50797973) |
+| **8** | [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/) | ⭐ 84 | 💬 14 | [HN Thread](https://news.ycombinator.com/item?id=50805459) |
+| **9** | [QuestDB (YC S20) Is Hiring a Core Database Engineer](https://questdb.com/careers/core-database-engineer/) | ⭐ 1 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=50807128) |
+| **10** | [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) | ⭐ 288 | 💬 153 | [HN Thread](https://news.ycombinator.com/item?id=50803268) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-08](archive/2026-12-08.md)
 - 📅 [2026-12-07](archive/2026-12-07.md)
 - 📅 [2026-12-06](archive/2026-12-06.md)
 - 📅 [2026-12-05](archive/2026-12-05.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-11-22](archive/2026-11-22.md)
 - 📅 [2026-11-21](archive/2026-11-21.md)
 - 📅 [2026-11-19](archive/2026-11-19.md)
-- 📅 [2026-11-18](archive/2026-11-18.md)
 
-*... and [87 older editions in the archive folder](archive/)*
+*... and [88 older editions in the archive folder](archive/)*
 
 ---
 
