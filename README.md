@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [HashiCorp Has Been Breached](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) | ⭐ 103 | 💬 16 | [HN Thread](https://news.ycombinator.com/item?id=50807594) |
-| **2** | ['War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down](https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en) | ⭐ 38 | 💬 18 | [HN Thread](https://news.ycombinator.com/item?id=50807349) |
-| **3** | [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) | ⭐ 662 | 💬 101 | [HN Thread](https://news.ycombinator.com/item?id=50805617) |
-| **4** | [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) | ⭐ 1129 | 💬 130 | [HN Thread](https://news.ycombinator.com/item?id=50798828) |
-| **5** | [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) | ⭐ 666 | 💬 154 | [HN Thread](https://news.ycombinator.com/item?id=50800677) |
-| **6** | [Nokia Composer in 512 Bytes](https://zserge.com/posts/nokia/) | ⭐ 36 | 💬 9 | [HN Thread](https://news.ycombinator.com/item?id=50783076) |
-| **7** | [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) | ⭐ 807 | 💬 703 | [HN Thread](https://news.ycombinator.com/item?id=50797973) |
-| **8** | [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/) | ⭐ 84 | 💬 14 | [HN Thread](https://news.ycombinator.com/item?id=50805459) |
-| **9** | [QuestDB (YC S20) Is Hiring a Core Database Engineer](https://questdb.com/careers/core-database-engineer/) | ⭐ 1 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=50807128) |
-| **10** | [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) | ⭐ 288 | 💬 153 | [HN Thread](https://news.ycombinator.com/item?id=50803268) |
+| **1** | [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal) | ⭐ 446 | 💬 126 | [HN Thread](https://news.ycombinator.com/item?id=50818064) |
+| **2** | [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) | ⭐ 205 | 💬 90 | [HN Thread](https://news.ycombinator.com/item?id=50818663) |
+| **3** | [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) | ⭐ 1132 | 💬 523 | [HN Thread](https://news.ycombinator.com/item?id=50810966) |
+| **4** | [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5) | ⭐ 122 | 💬 19 | [HN Thread](https://news.ycombinator.com/item?id=50780575) |
+| **5** | [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html) | ⭐ 88 | 💬 20 | [HN Thread](https://news.ycombinator.com/item?id=50819142) |
+| **6** | [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) | ⭐ 925 | 💬 599 | [HN Thread](https://news.ycombinator.com/item?id=50809071) |
+| **7** | [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) | ⭐ 390 | 💬 154 | [HN Thread](https://news.ycombinator.com/item?id=50813672) |
+| **8** | [Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256](https://twitter.com/paulmillr/status/2129049156719427881) | ⭐ 167 | 💬 34 | [HN Thread](https://news.ycombinator.com/item?id=50771154) |
+| **9** | [Vega](https://www.nianticspatial.com/blog/vega) | ⭐ 438 | 💬 104 | [HN Thread](https://news.ycombinator.com/item?id=50813095) |
+| **10** | [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) | ⭐ 505 | 💬 168 | [HN Thread](https://news.ycombinator.com/item?id=50810899) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-09](archive/2026-12-09.md)
 - 📅 [2026-12-08](archive/2026-12-08.md)
 - 📅 [2026-12-07](archive/2026-12-07.md)
 - 📅 [2026-12-06](archive/2026-12-06.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-11-23](archive/2026-11-23.md)
 - 📅 [2026-11-22](archive/2026-11-22.md)
 - 📅 [2026-11-21](archive/2026-11-21.md)
-- 📅 [2026-11-19](archive/2026-11-19.md)
 
-*... and [88 older editions in the archive folder](archive/)*
+*... and [89 older editions in the archive folder](archive/)*
 
 ---
 
