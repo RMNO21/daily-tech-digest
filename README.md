@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO](https://maccus.fr/en/deepseek-ipo-250-billion/) | ⭐ 96 | 💬 37 | [HN Thread](https://news.ycombinator.com/item?id=50842707) |
-| **2** | [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) | ⭐ 243 | 💬 117 | [HN Thread](https://news.ycombinator.com/item?id=50841026) |
-| **3** | [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/) | ⭐ 762 | 💬 344 | [HN Thread](https://news.ycombinator.com/item?id=50836606) |
-| **4** | [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | ⭐ 501 | 💬 74 | [HN Thread](https://news.ycombinator.com/item?id=50837516) |
-| **5** | [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) | ⭐ 211 | 💬 29 | [HN Thread](https://news.ycombinator.com/item?id=50838361) |
-| **6** | [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) | ⭐ 923 | 💬 569 | [HN Thread](https://news.ycombinator.com/item?id=50836021) |
-| **7** | [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/) | ⭐ 2618 | 💬 694 | [HN Thread](https://news.ycombinator.com/item?id=50837118) |
-| **8** | [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/) | ⭐ 207 | 💬 82 | [HN Thread](https://news.ycombinator.com/item?id=50798046) |
-| **9** | [CSS Wrapped 2026](https://developer.chrome.com/blog/css-wrapped-2026) | ⭐ 21 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=50842243) |
-| **10** | [Wonder where generic drug names come from? Two women in Chicago, that's where](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html) | ⭐ 178 | 💬 74 | [HN Thread](https://news.ycombinator.com/item?id=50821619) |
+| **1** | [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) | ⭐ 1228 | 💬 691 | [HN Thread](https://news.ycombinator.com/item?id=50857431) |
+| **2** | [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) | ⭐ 176 | 💬 39 | [HN Thread](https://news.ycombinator.com/item?id=50860580) |
+| **3** | [Portable Markdown – A PDF Alternative](https://portablemarkdown.com) | ⭐ 262 | 💬 131 | [HN Thread](https://news.ycombinator.com/item?id=50859578) |
+| **4** | [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/) | ⭐ 143 | 💬 35 | [HN Thread](https://news.ycombinator.com/item?id=50838363) |
+| **5** | [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator) | ⭐ 181 | 💬 23 | [HN Thread](https://news.ycombinator.com/item?id=50859662) |
+| **6** | [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) | ⭐ 45 | 💬 11 | [HN Thread](https://news.ycombinator.com/item?id=50861500) |
+| **7** | [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) | ⭐ 321 | 💬 63 | [HN Thread](https://news.ycombinator.com/item?id=50857365) |
+| **8** | [A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/) | ⭐ 120 | 💬 32 | [HN Thread](https://news.ycombinator.com/item?id=50859459) |
+| **9** | [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/) | ⭐ 19 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=50861666) |
+| **10** | [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) | ⭐ 300 | 💬 124 | [HN Thread](https://news.ycombinator.com/item?id=50859326) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-12](archive/2026-12-12.md)
 - 📅 [2026-12-10](archive/2026-12-10.md)
 - 📅 [2026-12-09](archive/2026-12-09.md)
 - 📅 [2026-12-08](archive/2026-12-08.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-11-27](archive/2026-11-27.md)
 - 📅 [2026-11-26](archive/2026-11-26.md)
 - 📅 [2026-11-23](archive/2026-11-23.md)
-- 📅 [2026-11-22](archive/2026-11-22.md)
 
-*... and [90 older editions in the archive folder](archive/)*
+*... and [91 older editions in the archive folder](archive/)*
 
 ---
 
