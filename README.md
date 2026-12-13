@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) | ⭐ 258 | 💬 219 | [HN Thread](https://news.ycombinator.com/item?id=50867875) |
-| **2** | [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) | ⭐ 125 | 💬 24 | [HN Thread](https://news.ycombinator.com/item?id=50867196) |
-| **3** | [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5) | ⭐ 95 | 💬 16 | [HN Thread](https://news.ycombinator.com/item?id=50867581) |
-| **4** | [Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks](https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks) | ⭐ 15 | 💬 2 | [HN Thread](https://news.ycombinator.com/item?id=50868625) |
-| **5** | [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups) | ⭐ 433 | 💬 249 | [HN Thread](https://news.ycombinator.com/item?id=50864336) |
-| **6** | [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time) | ⭐ 62 | 💬 14 | [HN Thread](https://news.ycombinator.com/item?id=50867684) |
-| **7** | [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) | ⭐ 595 | 💬 170 | [HN Thread](https://news.ycombinator.com/item?id=50863065) |
-| **8** | [I looked at 767 YC startups](https://chrystianschutz.com/blog/yc-767-startups/) | ⭐ 11 | 💬 1 | [HN Thread](https://news.ycombinator.com/item?id=50868371) |
-| **9** | [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy) | ⭐ 66 | 💬 19 | [HN Thread](https://news.ycombinator.com/item?id=50866006) |
-| **10** | [Show HN: Building a Peer to Peer "Internet"](https://github.com/plainprince/pwb) | ⭐ 162 | 💬 94 | [HN Thread](https://news.ycombinator.com/item?id=50864434) |
+| **1** | [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/) | ⭐ 101 | 💬 38 | [HN Thread](https://news.ycombinator.com/item?id=50873078) |
+| **2** | [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) | ⭐ 499 | 💬 227 | [HN Thread](https://news.ycombinator.com/item?id=50870018) |
+| **3** | [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/) | ⭐ 347 | 💬 181 | [HN Thread](https://news.ycombinator.com/item?id=50870672) |
+| **4** | [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md) | ⭐ 74 | 💬 3 | [HN Thread](https://news.ycombinator.com/item?id=50872883) |
+| **5** | [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) | ⭐ 549 | 💬 515 | [HN Thread](https://news.ycombinator.com/item?id=50867875) |
+| **6** | [Oxford Handbooks – OUP](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk) | ⭐ 16 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=50873458) |
+| **7** | [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) | ⭐ 34 | 💬 51 | [HN Thread](https://news.ycombinator.com/item?id=50872798) |
+| **8** | [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) | ⭐ 175 | 💬 62 | [HN Thread](https://news.ycombinator.com/item?id=50871407) |
+| **9** | [S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/) | ⭐ 74 | 💬 12 | [HN Thread](https://news.ycombinator.com/item?id=50871717) |
+| **10** | [Cat Petting Simulator](https://pet-the-cat.pages.dev/) | ⭐ 271 | 💬 88 | [HN Thread](https://news.ycombinator.com/item?id=50869171) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-13](archive/2026-12-13.md)
 - 📅 [2026-12-12](archive/2026-12-12.md)
 - 📅 [2026-12-10](archive/2026-12-10.md)
 - 📅 [2026-12-09](archive/2026-12-09.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-11-28](archive/2026-11-28.md)
 - 📅 [2026-11-27](archive/2026-11-27.md)
 - 📅 [2026-11-26](archive/2026-11-26.md)
-- 📅 [2026-11-23](archive/2026-11-23.md)
 
-*... and [91 older editions in the archive folder](archive/)*
+*... and [92 older editions in the archive folder](archive/)*
 
 ---
 
