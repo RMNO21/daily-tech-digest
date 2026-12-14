@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/) | ⭐ 101 | 💬 38 | [HN Thread](https://news.ycombinator.com/item?id=50873078) |
-| **2** | [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) | ⭐ 499 | 💬 227 | [HN Thread](https://news.ycombinator.com/item?id=50870018) |
-| **3** | [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/) | ⭐ 347 | 💬 181 | [HN Thread](https://news.ycombinator.com/item?id=50870672) |
-| **4** | [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md) | ⭐ 74 | 💬 3 | [HN Thread](https://news.ycombinator.com/item?id=50872883) |
-| **5** | [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) | ⭐ 549 | 💬 515 | [HN Thread](https://news.ycombinator.com/item?id=50867875) |
-| **6** | [Oxford Handbooks – OUP](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk) | ⭐ 16 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=50873458) |
-| **7** | [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) | ⭐ 34 | 💬 51 | [HN Thread](https://news.ycombinator.com/item?id=50872798) |
-| **8** | [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) | ⭐ 175 | 💬 62 | [HN Thread](https://news.ycombinator.com/item?id=50871407) |
-| **9** | [S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/) | ⭐ 74 | 💬 12 | [HN Thread](https://news.ycombinator.com/item?id=50871717) |
-| **10** | [Cat Petting Simulator](https://pet-the-cat.pages.dev/) | ⭐ 271 | 💬 88 | [HN Thread](https://news.ycombinator.com/item?id=50869171) |
+| **1** | [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) | ⭐ 824 | 💬 414 | [HN Thread](https://news.ycombinator.com/item?id=50889013) |
+| **2** | [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/) | ⭐ 966 | 💬 146 | [HN Thread](https://news.ycombinator.com/item?id=50888574) |
+| **3** | [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com) | ⭐ 154 | 💬 82 | [HN Thread](https://news.ycombinator.com/item?id=50889233) |
+| **4** | [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641) | ⭐ 245 | 💬 117 | [HN Thread](https://news.ycombinator.com/item?id=50888073) |
+| **5** | [Algorithmic Wage Experiments Destabilize Nursing](https://ainowinstitute.org/publications/research/same-gig-different-pay) | ⭐ 17 | 💬 2 | [HN Thread](https://news.ycombinator.com/item?id=50891230) |
+| **6** | [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14) | ⭐ 11 | 💬 2 | [HN Thread](https://news.ycombinator.com/item?id=50891222) |
+| **7** | [GPUI Kit 1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0) | ⭐ 17 | 💬 1 | [HN Thread](https://news.ycombinator.com/item?id=50890140) |
+| **8** | [Radio ga ga replaces screens with analog dials and e-ink display for AI audio](https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/) | ⭐ 40 | 💬 33 | [HN Thread](https://news.ycombinator.com/item?id=50888828) |
+| **9** | [Has the tech industry just gone mad?](https://slissner.com/posts/has-the-tech-industry-just-gone-mad/) | ⭐ 27 | 💬 25 | [HN Thread](https://news.ycombinator.com/item?id=50889591) |
+| **10** | [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747) | ⭐ 82 | 💬 107 | [HN Thread](https://news.ycombinator.com/item?id=50890747) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-14](archive/2026-12-14.md)
 - 📅 [2026-12-13](archive/2026-12-13.md)
 - 📅 [2026-12-12](archive/2026-12-12.md)
 - 📅 [2026-12-10](archive/2026-12-10.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-11-29](archive/2026-11-29.md)
 - 📅 [2026-11-28](archive/2026-11-28.md)
 - 📅 [2026-11-27](archive/2026-11-27.md)
-- 📅 [2026-11-26](archive/2026-11-26.md)
 
-*... and [92 older editions in the archive folder](archive/)*
+*... and [93 older editions in the archive folder](archive/)*
 
 ---
 
