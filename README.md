@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) | ⭐ 824 | 💬 414 | [HN Thread](https://news.ycombinator.com/item?id=50889013) |
-| **2** | [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/) | ⭐ 966 | 💬 146 | [HN Thread](https://news.ycombinator.com/item?id=50888574) |
-| **3** | [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com) | ⭐ 154 | 💬 82 | [HN Thread](https://news.ycombinator.com/item?id=50889233) |
-| **4** | [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641) | ⭐ 245 | 💬 117 | [HN Thread](https://news.ycombinator.com/item?id=50888073) |
-| **5** | [Algorithmic Wage Experiments Destabilize Nursing](https://ainowinstitute.org/publications/research/same-gig-different-pay) | ⭐ 17 | 💬 2 | [HN Thread](https://news.ycombinator.com/item?id=50891230) |
-| **6** | [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14) | ⭐ 11 | 💬 2 | [HN Thread](https://news.ycombinator.com/item?id=50891222) |
-| **7** | [GPUI Kit 1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0) | ⭐ 17 | 💬 1 | [HN Thread](https://news.ycombinator.com/item?id=50890140) |
-| **8** | [Radio ga ga replaces screens with analog dials and e-ink display for AI audio](https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/) | ⭐ 40 | 💬 33 | [HN Thread](https://news.ycombinator.com/item?id=50888828) |
-| **9** | [Has the tech industry just gone mad?](https://slissner.com/posts/has-the-tech-industry-just-gone-mad/) | ⭐ 27 | 💬 25 | [HN Thread](https://news.ycombinator.com/item?id=50889591) |
-| **10** | [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747) | ⭐ 82 | 💬 107 | [HN Thread](https://news.ycombinator.com/item?id=50890747) |
+| **1** | [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) | ⭐ 484 | 💬 96 | [HN Thread](https://news.ycombinator.com/item?id=50912948) |
+| **2** | [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) | ⭐ 2020 | 💬 1043 | [HN Thread](https://news.ycombinator.com/item?id=50906571) |
+| **3** | [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) | ⭐ 748 | 💬 285 | [HN Thread](https://news.ycombinator.com/item?id=50909348) |
+| **4** | [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) | ⭐ 117 | 💬 74 | [HN Thread](https://news.ycombinator.com/item?id=50914441) |
+| **5** | [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) | ⭐ 362 | 💬 103 | [HN Thread](https://news.ycombinator.com/item?id=50910525) |
+| **6** | [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) | ⭐ 339 | 💬 96 | [HN Thread](https://news.ycombinator.com/item?id=50911482) |
+| **7** | [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) | ⭐ 96 | 💬 34 | [HN Thread](https://news.ycombinator.com/item?id=50913660) |
+| **8** | [The 'magical' Shell history: Atuin](https://swissmakers.ch/en/shell-history-atuin/) | ⭐ 26 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=50900295) |
+| **9** | [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) | ⭐ 637 | 💬 240 | [HN Thread](https://news.ycombinator.com/item?id=50913048) |
+| **10** | [Elliptic Curve Discrete Logarithms in L[1/2] Time](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) | ⭐ 32 | 💬 10 | [HN Thread](https://news.ycombinator.com/item?id=50914594) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-16](archive/2026-12-16.md)
 - 📅 [2026-12-14](archive/2026-12-14.md)
 - 📅 [2026-12-13](archive/2026-12-13.md)
 - 📅 [2026-12-12](archive/2026-12-12.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-12-01](archive/2026-12-01.md)
 - 📅 [2026-11-29](archive/2026-11-29.md)
 - 📅 [2026-11-28](archive/2026-11-28.md)
-- 📅 [2026-11-27](archive/2026-11-27.md)
 
-*... and [93 older editions in the archive folder](archive/)*
+*... and [94 older editions in the archive folder](archive/)*
 
 ---
 
