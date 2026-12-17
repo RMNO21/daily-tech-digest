@@ -24,16 +24,16 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | ⭐ 779 | 💬 186 | [HN Thread](https://news.ycombinator.com/item?id=50936183) |
-| **2** | [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0) | ⭐ 497 | 💬 260 | [HN Thread](https://news.ycombinator.com/item?id=50936753) |
-| **3** | [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) | ⭐ 176 | 💬 83 | [HN Thread](https://news.ycombinator.com/item?id=50938539) |
-| **4** | [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7) | ⭐ 279 | 💬 87 | [HN Thread](https://news.ycombinator.com/item?id=50937919) |
-| **5** | [Claude Conjectures](https://www.anthropic.com/conjectures) | ⭐ 143 | 💬 54 | [HN Thread](https://news.ycombinator.com/item?id=50938868) |
-| **6** | [1Password incident fake interview to production in 21 minutes](https://1password.com/blog/security-incident-technical-analysis-nov-2026) | ⭐ 67 | 💬 35 | [HN Thread](https://news.ycombinator.com/item?id=50939388) |
-| **7** | [Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) | ⭐ 49 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=50939643) |
-| **8** | [Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists) | ⭐ 209 | 💬 91 | [HN Thread](https://news.ycombinator.com/item?id=50937717) |
-| **9** | [Tasklet (YC P26) Is Hiring for Customer Success in SF](https://tasklet.ai/careers/customer-success-engineer) | ⭐ 1 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=50938786) |
-| **10** | [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) | ⭐ 2363 | 💬 957 | [HN Thread](https://news.ycombinator.com/item?id=50927980) |
+| **1** | [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | ⭐ 727 | 💬 210 | [HN Thread](https://news.ycombinator.com/item?id=50940325) |
+| **2** | [Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)](https://nvd.nist.gov/vuln/detail/cve-2026-127227) | ⭐ 175 | 💬 39 | [HN Thread](https://news.ycombinator.com/item?id=50942394) |
+| **3** | [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | ⭐ 1135 | 💬 317 | [HN Thread](https://news.ycombinator.com/item?id=50936183) |
+| **4** | [Google Search now forcing login after 30 results](https://www.seroundtable.com/google-search-login-30-results-42783.html) | ⭐ 254 | 💬 152 | [HN Thread](https://news.ycombinator.com/item?id=50928360) |
+| **5** | [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) | ⭐ 740 | 💬 417 | [HN Thread](https://news.ycombinator.com/item?id=50936753) |
+| **6** | [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak) | ⭐ 232 | 💬 112 | [HN Thread](https://news.ycombinator.com/item?id=50939439) |
+| **7** | [Claude Conjectures](https://www.anthropic.com/conjectures) | ⭐ 410 | 💬 233 | [HN Thread](https://news.ycombinator.com/item?id=50938868) |
+| **8** | [Internet Friends](https://xkcd.com/3338/) | ⭐ 1437 | 💬 301 | [HN Thread](https://news.ycombinator.com/item?id=50924121) |
+| **9** | [Superconductivity in high-pressure hydrides confirmed near the ice point](https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides) | ⭐ 78 | 💬 76 | [HN Thread](https://news.ycombinator.com/item?id=50927911) |
+| **10** | [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519) | ⭐ 1 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=50942629) |
 
 ---
 
