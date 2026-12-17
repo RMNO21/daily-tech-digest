@@ -24,16 +24,16 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) | ⭐ 968 | 💬 393 | [HN Thread](https://news.ycombinator.com/item?id=50927980) |
-| **2** | [The end of Anna's Archive](https://annas-archive.gl/) | ⭐ 2746 | 💬 676 | [HN Thread](https://news.ycombinator.com/item?id=50924202) |
-| **3** | [Own Your Phone](https://www.ownyourphone.org/) | ⭐ 924 | 💬 265 | [HN Thread](https://news.ycombinator.com/item?id=50925154) |
-| **4** | [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/) | ⭐ 73 | 💬 43 | [HN Thread](https://news.ycombinator.com/item?id=50930674) |
-| **5** | [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) | ⭐ 262 | 💬 91 | [HN Thread](https://news.ycombinator.com/item?id=50928210) |
-| **6** | [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/) | ⭐ 259 | 💬 31 | [HN Thread](https://news.ycombinator.com/item?id=50926931) |
-| **7** | [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x) | ⭐ 114 | 💬 13 | [HN Thread](https://news.ycombinator.com/item?id=50928992) |
-| **8** | [FreeBSD 15.2 Release](https://www.freebsd.org/releases/15.2R/relnotes/) | ⭐ 13 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=50900902) |
-| **9** | [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) | ⭐ 397 | 💬 114 | [HN Thread](https://news.ycombinator.com/item?id=50924548) |
-| **10** | [Pixel Art for an Incompetent Artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/) | ⭐ 66 | 💬 28 | [HN Thread](https://news.ycombinator.com/item?id=50890124) |
+| **1** | [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | ⭐ 779 | 💬 186 | [HN Thread](https://news.ycombinator.com/item?id=50936183) |
+| **2** | [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0) | ⭐ 497 | 💬 260 | [HN Thread](https://news.ycombinator.com/item?id=50936753) |
+| **3** | [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) | ⭐ 176 | 💬 83 | [HN Thread](https://news.ycombinator.com/item?id=50938539) |
+| **4** | [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7) | ⭐ 279 | 💬 87 | [HN Thread](https://news.ycombinator.com/item?id=50937919) |
+| **5** | [Claude Conjectures](https://www.anthropic.com/conjectures) | ⭐ 143 | 💬 54 | [HN Thread](https://news.ycombinator.com/item?id=50938868) |
+| **6** | [1Password incident fake interview to production in 21 minutes](https://1password.com/blog/security-incident-technical-analysis-nov-2026) | ⭐ 67 | 💬 35 | [HN Thread](https://news.ycombinator.com/item?id=50939388) |
+| **7** | [Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) | ⭐ 49 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=50939643) |
+| **8** | [Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists) | ⭐ 209 | 💬 91 | [HN Thread](https://news.ycombinator.com/item?id=50937717) |
+| **9** | [Tasklet (YC P26) Is Hiring for Customer Success in SF](https://tasklet.ai/careers/customer-success-engineer) | ⭐ 1 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=50938786) |
+| **10** | [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) | ⭐ 2363 | 💬 957 | [HN Thread](https://news.ycombinator.com/item?id=50927980) |
 
 ---
 
