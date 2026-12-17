@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) | ⭐ 484 | 💬 96 | [HN Thread](https://news.ycombinator.com/item?id=50912948) |
-| **2** | [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) | ⭐ 2020 | 💬 1043 | [HN Thread](https://news.ycombinator.com/item?id=50906571) |
-| **3** | [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) | ⭐ 748 | 💬 285 | [HN Thread](https://news.ycombinator.com/item?id=50909348) |
-| **4** | [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) | ⭐ 117 | 💬 74 | [HN Thread](https://news.ycombinator.com/item?id=50914441) |
-| **5** | [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) | ⭐ 362 | 💬 103 | [HN Thread](https://news.ycombinator.com/item?id=50910525) |
-| **6** | [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) | ⭐ 339 | 💬 96 | [HN Thread](https://news.ycombinator.com/item?id=50911482) |
-| **7** | [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) | ⭐ 96 | 💬 34 | [HN Thread](https://news.ycombinator.com/item?id=50913660) |
-| **8** | [The 'magical' Shell history: Atuin](https://swissmakers.ch/en/shell-history-atuin/) | ⭐ 26 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=50900295) |
-| **9** | [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) | ⭐ 637 | 💬 240 | [HN Thread](https://news.ycombinator.com/item?id=50913048) |
-| **10** | [Elliptic Curve Discrete Logarithms in L[1/2] Time](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) | ⭐ 32 | 💬 10 | [HN Thread](https://news.ycombinator.com/item?id=50914594) |
+| **1** | [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) | ⭐ 968 | 💬 393 | [HN Thread](https://news.ycombinator.com/item?id=50927980) |
+| **2** | [The end of Anna's Archive](https://annas-archive.gl/) | ⭐ 2746 | 💬 676 | [HN Thread](https://news.ycombinator.com/item?id=50924202) |
+| **3** | [Own Your Phone](https://www.ownyourphone.org/) | ⭐ 924 | 💬 265 | [HN Thread](https://news.ycombinator.com/item?id=50925154) |
+| **4** | [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/) | ⭐ 73 | 💬 43 | [HN Thread](https://news.ycombinator.com/item?id=50930674) |
+| **5** | [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) | ⭐ 262 | 💬 91 | [HN Thread](https://news.ycombinator.com/item?id=50928210) |
+| **6** | [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/) | ⭐ 259 | 💬 31 | [HN Thread](https://news.ycombinator.com/item?id=50926931) |
+| **7** | [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x) | ⭐ 114 | 💬 13 | [HN Thread](https://news.ycombinator.com/item?id=50928992) |
+| **8** | [FreeBSD 15.2 Release](https://www.freebsd.org/releases/15.2R/relnotes/) | ⭐ 13 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=50900902) |
+| **9** | [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) | ⭐ 397 | 💬 114 | [HN Thread](https://news.ycombinator.com/item?id=50924548) |
+| **10** | [Pixel Art for an Incompetent Artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/) | ⭐ 66 | 💬 28 | [HN Thread](https://news.ycombinator.com/item?id=50890124) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-17](archive/2026-12-17.md)
 - 📅 [2026-12-16](archive/2026-12-16.md)
 - 📅 [2026-12-14](archive/2026-12-14.md)
 - 📅 [2026-12-13](archive/2026-12-13.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-12-03](archive/2026-12-03.md)
 - 📅 [2026-12-01](archive/2026-12-01.md)
 - 📅 [2026-11-29](archive/2026-11-29.md)
-- 📅 [2026-11-28](archive/2026-11-28.md)
 
-*... and [94 older editions in the archive folder](archive/)*
+*... and [95 older editions in the archive folder](archive/)*
 
 ---
 
