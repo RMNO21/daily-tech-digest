@@ -24,16 +24,16 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) | ⭐ 392 | 💬 74 | [HN Thread](https://news.ycombinator.com/item?id=50962809) |
-| **2** | [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/) | ⭐ 70 | 💬 37 | [HN Thread](https://news.ycombinator.com/item?id=50920154) |
-| **3** | [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) | ⭐ 1263 | 💬 340 | [HN Thread](https://news.ycombinator.com/item?id=50955002) |
-| **4** | [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) | ⭐ 610 | 💬 180 | [HN Thread](https://news.ycombinator.com/item?id=50957517) |
-| **5** | [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) | ⭐ 305 | 💬 165 | [HN Thread](https://news.ycombinator.com/item?id=50960211) |
-| **6** | [PureDarwin 2026.12: A Fresh Start](https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html) | ⭐ 54 | 💬 7 | [HN Thread](https://news.ycombinator.com/item?id=50915267) |
-| **7** | [The Missing IBM Slides](https://mylesmarino.com/posts/ibm) | ⭐ 97 | 💬 7 | [HN Thread](https://news.ycombinator.com/item?id=50919853) |
-| **8** | [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) | ⭐ 531 | 💬 450 | [HN Thread](https://news.ycombinator.com/item?id=50957790) |
-| **9** | [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | ⭐ 738 | 💬 607 | [HN Thread](https://news.ycombinator.com/item?id=50953587) |
-| **10** | [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) | ⭐ 145 | 💬 14 | [HN Thread](https://news.ycombinator.com/item?id=50961089) |
+| **1** | [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc) | ⭐ 636 | 💬 193 | [HN Thread](https://news.ycombinator.com/item?id=50966598) |
+| **2** | [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her) | ⭐ 215 | 💬 119 | [HN Thread](https://news.ycombinator.com/item?id=50928555) |
+| **3** | [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) | ⭐ 15 | 💬 2 | [HN Thread](https://news.ycombinator.com/item?id=50967977) |
+| **4** | [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) | ⭐ 991 | 💬 387 | [HN Thread](https://news.ycombinator.com/item?id=50965083) |
+| **5** | [Low Tech Webring Directory](https://emreed.net/LowTech_Directory) | ⭐ 45 | 💬 9 | [HN Thread](https://news.ycombinator.com/item?id=50966622) |
+| **6** | [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/) | ⭐ 337 | 💬 217 | [HN Thread](https://news.ycombinator.com/item?id=50964784) |
+| **7** | [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) | ⭐ 827 | 💬 252 | [HN Thread](https://news.ycombinator.com/item?id=50962809) |
+| **8** | [Self-hosting your own media considered harmful according to YouTube (2025)](https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/) | ⭐ 133 | 💬 35 | [HN Thread](https://news.ycombinator.com/item?id=50966333) |
+| **9** | [Lisperati 1000 DIY handheld computer](https://github.com/drcode/lisperati-1000-diy) | ⭐ 70 | 💬 9 | [HN Thread](https://news.ycombinator.com/item?id=50952429) |
+| **10** | [Disassembling a ThinkPad 220 from Japan](https://justanotherelectronicsblog.com/?p=1331) | ⭐ 32 | 💬 2 | [HN Thread](https://news.ycombinator.com/item?id=50928980) |
 
 ---
 
