@@ -24,16 +24,16 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc) | ⭐ 636 | 💬 193 | [HN Thread](https://news.ycombinator.com/item?id=50966598) |
-| **2** | [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her) | ⭐ 215 | 💬 119 | [HN Thread](https://news.ycombinator.com/item?id=50928555) |
-| **3** | [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) | ⭐ 15 | 💬 2 | [HN Thread](https://news.ycombinator.com/item?id=50967977) |
-| **4** | [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) | ⭐ 991 | 💬 387 | [HN Thread](https://news.ycombinator.com/item?id=50965083) |
-| **5** | [Low Tech Webring Directory](https://emreed.net/LowTech_Directory) | ⭐ 45 | 💬 9 | [HN Thread](https://news.ycombinator.com/item?id=50966622) |
-| **6** | [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/) | ⭐ 337 | 💬 217 | [HN Thread](https://news.ycombinator.com/item?id=50964784) |
-| **7** | [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) | ⭐ 827 | 💬 252 | [HN Thread](https://news.ycombinator.com/item?id=50962809) |
-| **8** | [Self-hosting your own media considered harmful according to YouTube (2025)](https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/) | ⭐ 133 | 💬 35 | [HN Thread](https://news.ycombinator.com/item?id=50966333) |
-| **9** | [Lisperati 1000 DIY handheld computer](https://github.com/drcode/lisperati-1000-diy) | ⭐ 70 | 💬 9 | [HN Thread](https://news.ycombinator.com/item?id=50952429) |
-| **10** | [Disassembling a ThinkPad 220 from Japan](https://justanotherelectronicsblog.com/?p=1331) | ⭐ 32 | 💬 2 | [HN Thread](https://news.ycombinator.com/item?id=50928980) |
+| **1** | [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353) | ⭐ 758 | 💬 270 | [HN Thread](https://news.ycombinator.com/item?id=50968353) |
+| **2** | [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) | ⭐ 83 | 💬 11 | [HN Thread](https://news.ycombinator.com/item?id=50965110) |
+| **3** | [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) | ⭐ 55 | 💬 12 | [HN Thread](https://news.ycombinator.com/item?id=50955613) |
+| **4** | [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter) | ⭐ 66 | 💬 18 | [HN Thread](https://news.ycombinator.com/item?id=50961166) |
+| **5** | [Brilliant computer chip Diné weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) | ⭐ 103 | 💬 15 | [HN Thread](https://news.ycombinator.com/item?id=50967977) |
+| **6** | [FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame) | ⭐ 38 | 💬 16 | [HN Thread](https://news.ycombinator.com/item?id=50945868) |
+| **7** | [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) | ⭐ 1462 | 💬 374 | [HN Thread](https://news.ycombinator.com/item?id=50966598) |
+| **8** | [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) | ⭐ 1692 | 💬 636 | [HN Thread](https://news.ycombinator.com/item?id=50965083) |
+| **9** | [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm) | ⭐ 35 | 💬 18 | [HN Thread](https://news.ycombinator.com/item?id=50951469) |
+| **10** | [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) | ⭐ 198 | 💬 178 | [HN Thread](https://news.ycombinator.com/item?id=50965782) |
 
 ---
 
