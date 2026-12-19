@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | ⭐ 727 | 💬 210 | [HN Thread](https://news.ycombinator.com/item?id=50940325) |
-| **2** | [Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)](https://nvd.nist.gov/vuln/detail/cve-2026-127227) | ⭐ 175 | 💬 39 | [HN Thread](https://news.ycombinator.com/item?id=50942394) |
-| **3** | [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | ⭐ 1135 | 💬 317 | [HN Thread](https://news.ycombinator.com/item?id=50936183) |
-| **4** | [Google Search now forcing login after 30 results](https://www.seroundtable.com/google-search-login-30-results-42783.html) | ⭐ 254 | 💬 152 | [HN Thread](https://news.ycombinator.com/item?id=50928360) |
-| **5** | [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) | ⭐ 740 | 💬 417 | [HN Thread](https://news.ycombinator.com/item?id=50936753) |
-| **6** | [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak) | ⭐ 232 | 💬 112 | [HN Thread](https://news.ycombinator.com/item?id=50939439) |
-| **7** | [Claude Conjectures](https://www.anthropic.com/conjectures) | ⭐ 410 | 💬 233 | [HN Thread](https://news.ycombinator.com/item?id=50938868) |
-| **8** | [Internet Friends](https://xkcd.com/3338/) | ⭐ 1437 | 💬 301 | [HN Thread](https://news.ycombinator.com/item?id=50924121) |
-| **9** | [Superconductivity in high-pressure hydrides confirmed near the ice point](https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides) | ⭐ 78 | 💬 76 | [HN Thread](https://news.ycombinator.com/item?id=50927911) |
-| **10** | [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519) | ⭐ 1 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=50942629) |
+| **1** | [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) | ⭐ 392 | 💬 74 | [HN Thread](https://news.ycombinator.com/item?id=50962809) |
+| **2** | [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/) | ⭐ 70 | 💬 37 | [HN Thread](https://news.ycombinator.com/item?id=50920154) |
+| **3** | [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) | ⭐ 1263 | 💬 340 | [HN Thread](https://news.ycombinator.com/item?id=50955002) |
+| **4** | [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) | ⭐ 610 | 💬 180 | [HN Thread](https://news.ycombinator.com/item?id=50957517) |
+| **5** | [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) | ⭐ 305 | 💬 165 | [HN Thread](https://news.ycombinator.com/item?id=50960211) |
+| **6** | [PureDarwin 2026.12: A Fresh Start](https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html) | ⭐ 54 | 💬 7 | [HN Thread](https://news.ycombinator.com/item?id=50915267) |
+| **7** | [The Missing IBM Slides](https://mylesmarino.com/posts/ibm) | ⭐ 97 | 💬 7 | [HN Thread](https://news.ycombinator.com/item?id=50919853) |
+| **8** | [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) | ⭐ 531 | 💬 450 | [HN Thread](https://news.ycombinator.com/item?id=50957790) |
+| **9** | [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | ⭐ 738 | 💬 607 | [HN Thread](https://news.ycombinator.com/item?id=50953587) |
+| **10** | [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) | ⭐ 145 | 💬 14 | [HN Thread](https://news.ycombinator.com/item?id=50961089) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-19](archive/2026-12-19.md)
 - 📅 [2026-12-17](archive/2026-12-17.md)
 - 📅 [2026-12-16](archive/2026-12-16.md)
 - 📅 [2026-12-14](archive/2026-12-14.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-12-05](archive/2026-12-05.md)
 - 📅 [2026-12-03](archive/2026-12-03.md)
 - 📅 [2026-12-01](archive/2026-12-01.md)
-- 📅 [2026-11-29](archive/2026-11-29.md)
 
-*... and [95 older editions in the archive folder](archive/)*
+*... and [96 older editions in the archive folder](archive/)*
 
 ---
 
