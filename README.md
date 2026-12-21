@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353) | ⭐ 758 | 💬 270 | [HN Thread](https://news.ycombinator.com/item?id=50968353) |
-| **2** | [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) | ⭐ 83 | 💬 11 | [HN Thread](https://news.ycombinator.com/item?id=50965110) |
-| **3** | [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) | ⭐ 55 | 💬 12 | [HN Thread](https://news.ycombinator.com/item?id=50955613) |
-| **4** | [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter) | ⭐ 66 | 💬 18 | [HN Thread](https://news.ycombinator.com/item?id=50961166) |
-| **5** | [Brilliant computer chip Diné weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) | ⭐ 103 | 💬 15 | [HN Thread](https://news.ycombinator.com/item?id=50967977) |
-| **6** | [FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame) | ⭐ 38 | 💬 16 | [HN Thread](https://news.ycombinator.com/item?id=50945868) |
-| **7** | [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) | ⭐ 1462 | 💬 374 | [HN Thread](https://news.ycombinator.com/item?id=50966598) |
-| **8** | [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) | ⭐ 1692 | 💬 636 | [HN Thread](https://news.ycombinator.com/item?id=50965083) |
-| **9** | [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm) | ⭐ 35 | 💬 18 | [HN Thread](https://news.ycombinator.com/item?id=50951469) |
-| **10** | [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) | ⭐ 198 | 💬 178 | [HN Thread](https://news.ycombinator.com/item?id=50965782) |
+| **1** | [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens) | ⭐ 181 | 💬 68 | [HN Thread](https://news.ycombinator.com/item?id=50983461) |
+| **2** | [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) | ⭐ 557 | 💬 1154 | [HN Thread](https://news.ycombinator.com/item?id=50977627) |
+| **3** | [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) | ⭐ 452 | 💬 52 | [HN Thread](https://news.ycombinator.com/item?id=50952276) |
+| **4** | [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/) | ⭐ 13 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=50952351) |
+| **5** | [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) | ⭐ 272 | 💬 239 | [HN Thread](https://news.ycombinator.com/item?id=50982847) |
+| **6** | [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor) | ⭐ 88 | 💬 22 | [HN Thread](https://news.ycombinator.com/item?id=50950956) |
+| **7** | [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/) | ⭐ 63 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=50984249) |
+| **8** | [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) | ⭐ 106 | 💬 5 | [HN Thread](https://news.ycombinator.com/item?id=50982646) |
+| **9** | [Rocq4All: A certified kernel for Lean and Rocq](https://galilei.com/research/who-specs-the-provers/) | ⭐ 28 | 💬 12 | [HN Thread](https://news.ycombinator.com/item?id=50950316) |
+| **10** | [The rise and fall of hallucinated citations](https://paperpile.com/blog/rise-and-fall-hallucinations/) | ⭐ 63 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=50951571) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-21](archive/2026-12-21.md)
 - 📅 [2026-12-19](archive/2026-12-19.md)
 - 📅 [2026-12-17](archive/2026-12-17.md)
 - 📅 [2026-12-16](archive/2026-12-16.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-12-06](archive/2026-12-06.md)
 - 📅 [2026-12-05](archive/2026-12-05.md)
 - 📅 [2026-12-03](archive/2026-12-03.md)
-- 📅 [2026-12-01](archive/2026-12-01.md)
 
-*... and [96 older editions in the archive folder](archive/)*
+*... and [97 older editions in the archive folder](archive/)*
 
 ---
 
