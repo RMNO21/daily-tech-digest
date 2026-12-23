@@ -24,16 +24,16 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) | ⭐ 203 | 💬 46 | [HN Thread](https://news.ycombinator.com/item?id=51022963) |
-| **2** | [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) | ⭐ 49 | 💬 6 | [HN Thread](https://news.ycombinator.com/item?id=51025260) |
-| **3** | [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) | ⭐ 1319 | 💬 561 | [HN Thread](https://news.ycombinator.com/item?id=51019938) |
-| **4** | [Shellvetica](https://eieio.games/shellvetica/) | ⭐ 17 | 💬 1 | [HN Thread](https://news.ycombinator.com/item?id=51025885) |
-| **5** | [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented) | ⭐ 367 | 💬 107 | [HN Thread](https://news.ycombinator.com/item?id=51022690) |
-| **6** | [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) | ⭐ 351 | 💬 113 | [HN Thread](https://news.ycombinator.com/item?id=51022703) |
-| **7** | [The UK Web Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes) | ⭐ 79 | 💬 5 | [HN Thread](https://news.ycombinator.com/item?id=51022194) |
-| **8** | [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device) | ⭐ 66 | 💬 38 | [HN Thread](https://news.ycombinator.com/item?id=51022222) |
-| **9** | [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026) | ⭐ 12 | 💬 3 | [HN Thread](https://news.ycombinator.com/item?id=51025439) |
-| **10** | [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) | ⭐ 418 | 💬 316 | [HN Thread](https://news.ycombinator.com/item?id=51020354) |
+| **1** | [Shellvetica](https://eieio.games/shellvetica/) | ⭐ 818 | 💬 119 | [HN Thread](https://news.ycombinator.com/item?id=51025885) |
+| **2** | [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) | ⭐ 169 | 💬 227 | [HN Thread](https://news.ycombinator.com/item?id=50999769) |
+| **3** | [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) | ⭐ 290 | 💬 143 | [HN Thread](https://news.ycombinator.com/item?id=51026332) |
+| **4** | [Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html) | ⭐ 102 | 💬 25 | [HN Thread](https://news.ycombinator.com/item?id=51028154) |
+| **5** | [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf) | ⭐ 85 | 💬 7 | [HN Thread](https://news.ycombinator.com/item?id=51028780) |
+| **6** | [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) | ⭐ 251 | 💬 110 | [HN Thread](https://news.ycombinator.com/item?id=51027707) |
+| **7** | [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) | ⭐ 260 | 💬 104 | [HN Thread](https://news.ycombinator.com/item?id=51025260) |
+| **8** | [Exercise does not cause Atrial Fibrillation in men](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/) | ⭐ 34 | 💬 17 | [HN Thread](https://news.ycombinator.com/item?id=51028871) |
+| **9** | [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes) | ⭐ 84 | 💬 47 | [HN Thread](https://news.ycombinator.com/item?id=51028083) |
+| **10** | [Integer Factorization Reduces to Finding Nash Equilibrium](https://hexagonmath.org/2612.06298v1) | ⭐ 39 | 💬 5 | [HN Thread](https://news.ycombinator.com/item?id=51028661) |
 
 ---
 
