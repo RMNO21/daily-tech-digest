@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens) | ⭐ 181 | 💬 68 | [HN Thread](https://news.ycombinator.com/item?id=50983461) |
-| **2** | [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) | ⭐ 557 | 💬 1154 | [HN Thread](https://news.ycombinator.com/item?id=50977627) |
-| **3** | [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) | ⭐ 452 | 💬 52 | [HN Thread](https://news.ycombinator.com/item?id=50952276) |
-| **4** | [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/) | ⭐ 13 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=50952351) |
-| **5** | [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) | ⭐ 272 | 💬 239 | [HN Thread](https://news.ycombinator.com/item?id=50982847) |
-| **6** | [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor) | ⭐ 88 | 💬 22 | [HN Thread](https://news.ycombinator.com/item?id=50950956) |
-| **7** | [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/) | ⭐ 63 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=50984249) |
-| **8** | [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) | ⭐ 106 | 💬 5 | [HN Thread](https://news.ycombinator.com/item?id=50982646) |
-| **9** | [Rocq4All: A certified kernel for Lean and Rocq](https://galilei.com/research/who-specs-the-provers/) | ⭐ 28 | 💬 12 | [HN Thread](https://news.ycombinator.com/item?id=50950316) |
-| **10** | [The rise and fall of hallucinated citations](https://paperpile.com/blog/rise-and-fall-hallucinations/) | ⭐ 63 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=50951571) |
+| **1** | [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) | ⭐ 203 | 💬 46 | [HN Thread](https://news.ycombinator.com/item?id=51022963) |
+| **2** | [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) | ⭐ 49 | 💬 6 | [HN Thread](https://news.ycombinator.com/item?id=51025260) |
+| **3** | [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) | ⭐ 1319 | 💬 561 | [HN Thread](https://news.ycombinator.com/item?id=51019938) |
+| **4** | [Shellvetica](https://eieio.games/shellvetica/) | ⭐ 17 | 💬 1 | [HN Thread](https://news.ycombinator.com/item?id=51025885) |
+| **5** | [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented) | ⭐ 367 | 💬 107 | [HN Thread](https://news.ycombinator.com/item?id=51022690) |
+| **6** | [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) | ⭐ 351 | 💬 113 | [HN Thread](https://news.ycombinator.com/item?id=51022703) |
+| **7** | [The UK Web Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes) | ⭐ 79 | 💬 5 | [HN Thread](https://news.ycombinator.com/item?id=51022194) |
+| **8** | [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device) | ⭐ 66 | 💬 38 | [HN Thread](https://news.ycombinator.com/item?id=51022222) |
+| **9** | [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026) | ⭐ 12 | 💬 3 | [HN Thread](https://news.ycombinator.com/item?id=51025439) |
+| **10** | [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) | ⭐ 418 | 💬 316 | [HN Thread](https://news.ycombinator.com/item?id=51020354) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-23](archive/2026-12-23.md)
 - 📅 [2026-12-21](archive/2026-12-21.md)
 - 📅 [2026-12-19](archive/2026-12-19.md)
 - 📅 [2026-12-17](archive/2026-12-17.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-12-07](archive/2026-12-07.md)
 - 📅 [2026-12-06](archive/2026-12-06.md)
 - 📅 [2026-12-05](archive/2026-12-05.md)
-- 📅 [2026-12-03](archive/2026-12-03.md)
 
-*... and [97 older editions in the archive folder](archive/)*
+*... and [98 older editions in the archive folder](archive/)*
 
 ---
 
