@@ -24,16 +24,16 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) | ⭐ 398 | 💬 190 | [HN Thread](https://news.ycombinator.com/item?id=51033885) |
-| **2** | [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942) | ⭐ 73 | 💬 20 | [HN Thread](https://news.ycombinator.com/item?id=51034783) |
-| **3** | [Shellvetica](https://eieio.games/shellvetica/) | ⭐ 1161 | 💬 153 | [HN Thread](https://news.ycombinator.com/item?id=51025885) |
-| **4** | [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/) | ⭐ 26 | 💬 17 | [HN Thread](https://news.ycombinator.com/item?id=51035653) |
-| **5** | [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) | ⭐ 746 | 💬 1069 | [HN Thread](https://news.ycombinator.com/item?id=50999769) |
-| **6** | [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps) | ⭐ 173 | 💬 113 | [HN Thread](https://news.ycombinator.com/item?id=51010247) |
-| **7** | [New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/) | ⭐ 96 | 💬 16 | [HN Thread](https://news.ycombinator.com/item?id=51011477) |
-| **8** | [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) | ⭐ 377 | 💬 131 | [HN Thread](https://news.ycombinator.com/item?id=51030851) |
-| **9** | [Ugly (But Fast) Dot Product](https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html) | ⭐ 59 | 💬 11 | [HN Thread](https://news.ycombinator.com/item?id=51014394) |
-| **10** | [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) | ⭐ 450 | 💬 205 | [HN Thread](https://news.ycombinator.com/item?id=51026332) |
+| **1** | [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) | ⭐ 803 | 💬 292 | [HN Thread](https://news.ycombinator.com/item?id=51027595) |
+| **2** | [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) | ⭐ 513 | 💬 62 | [HN Thread](https://news.ycombinator.com/item?id=50991550) |
+| **3** | [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) | ⭐ 184 | 💬 32 | [HN Thread](https://news.ycombinator.com/item?id=51041924) |
+| **4** | [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) | ⭐ 56 | 💬 5 | [HN Thread](https://news.ycombinator.com/item?id=51043148) |
+| **5** | [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) | ⭐ 377 | 💬 182 | [HN Thread](https://news.ycombinator.com/item?id=51039008) |
+| **6** | [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/) | ⭐ 66 | 💬 14 | [HN Thread](https://news.ycombinator.com/item?id=51042528) |
+| **7** | [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records) | ⭐ 165 | 💬 66 | [HN Thread](https://news.ycombinator.com/item?id=51040075) |
+| **8** | [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) | ⭐ 612 | 💬 974 | [HN Thread](https://news.ycombinator.com/item?id=51036098) |
+| **9** | [The hard problem of consciousness doesn't correlate with anything](https://www.astralcodexten.com/p/the-hard-problem-of-consciousness) | ⭐ 134 | 💬 218 | [HN Thread](https://news.ycombinator.com/item?id=51030842) |
+| **10** | [Show HN: Say Sans – see how English sounds](https://adam.am/saysans/) | ⭐ 139 | 💬 80 | [HN Thread](https://news.ycombinator.com/item?id=51028540) |
 
 ---
 
