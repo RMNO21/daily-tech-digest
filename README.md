@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Shellvetica](https://eieio.games/shellvetica/) | ⭐ 818 | 💬 119 | [HN Thread](https://news.ycombinator.com/item?id=51025885) |
-| **2** | [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) | ⭐ 169 | 💬 227 | [HN Thread](https://news.ycombinator.com/item?id=50999769) |
-| **3** | [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) | ⭐ 290 | 💬 143 | [HN Thread](https://news.ycombinator.com/item?id=51026332) |
-| **4** | [Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html) | ⭐ 102 | 💬 25 | [HN Thread](https://news.ycombinator.com/item?id=51028154) |
-| **5** | [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf) | ⭐ 85 | 💬 7 | [HN Thread](https://news.ycombinator.com/item?id=51028780) |
-| **6** | [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) | ⭐ 251 | 💬 110 | [HN Thread](https://news.ycombinator.com/item?id=51027707) |
-| **7** | [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) | ⭐ 260 | 💬 104 | [HN Thread](https://news.ycombinator.com/item?id=51025260) |
-| **8** | [Exercise does not cause Atrial Fibrillation in men](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/) | ⭐ 34 | 💬 17 | [HN Thread](https://news.ycombinator.com/item?id=51028871) |
-| **9** | [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes) | ⭐ 84 | 💬 47 | [HN Thread](https://news.ycombinator.com/item?id=51028083) |
-| **10** | [Integer Factorization Reduces to Finding Nash Equilibrium](https://hexagonmath.org/2612.06298v1) | ⭐ 39 | 💬 5 | [HN Thread](https://news.ycombinator.com/item?id=51028661) |
+| **1** | [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) | ⭐ 398 | 💬 190 | [HN Thread](https://news.ycombinator.com/item?id=51033885) |
+| **2** | [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942) | ⭐ 73 | 💬 20 | [HN Thread](https://news.ycombinator.com/item?id=51034783) |
+| **3** | [Shellvetica](https://eieio.games/shellvetica/) | ⭐ 1161 | 💬 153 | [HN Thread](https://news.ycombinator.com/item?id=51025885) |
+| **4** | [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/) | ⭐ 26 | 💬 17 | [HN Thread](https://news.ycombinator.com/item?id=51035653) |
+| **5** | [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) | ⭐ 746 | 💬 1069 | [HN Thread](https://news.ycombinator.com/item?id=50999769) |
+| **6** | [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps) | ⭐ 173 | 💬 113 | [HN Thread](https://news.ycombinator.com/item?id=51010247) |
+| **7** | [New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/) | ⭐ 96 | 💬 16 | [HN Thread](https://news.ycombinator.com/item?id=51011477) |
+| **8** | [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) | ⭐ 377 | 💬 131 | [HN Thread](https://news.ycombinator.com/item?id=51030851) |
+| **9** | [Ugly (But Fast) Dot Product](https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html) | ⭐ 59 | 💬 11 | [HN Thread](https://news.ycombinator.com/item?id=51014394) |
+| **10** | [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) | ⭐ 450 | 💬 205 | [HN Thread](https://news.ycombinator.com/item?id=51026332) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-24](archive/2026-12-24.md)
 - 📅 [2026-12-23](archive/2026-12-23.md)
 - 📅 [2026-12-21](archive/2026-12-21.md)
 - 📅 [2026-12-19](archive/2026-12-19.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-12-08](archive/2026-12-08.md)
 - 📅 [2026-12-07](archive/2026-12-07.md)
 - 📅 [2026-12-06](archive/2026-12-06.md)
-- 📅 [2026-12-05](archive/2026-12-05.md)
 
-*... and [98 older editions in the archive folder](archive/)*
+*... and [99 older editions in the archive folder](archive/)*
 
 ---
 
