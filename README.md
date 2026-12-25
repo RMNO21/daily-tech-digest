@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) | ⭐ 803 | 💬 292 | [HN Thread](https://news.ycombinator.com/item?id=51027595) |
-| **2** | [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) | ⭐ 513 | 💬 62 | [HN Thread](https://news.ycombinator.com/item?id=50991550) |
-| **3** | [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) | ⭐ 184 | 💬 32 | [HN Thread](https://news.ycombinator.com/item?id=51041924) |
-| **4** | [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) | ⭐ 56 | 💬 5 | [HN Thread](https://news.ycombinator.com/item?id=51043148) |
-| **5** | [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) | ⭐ 377 | 💬 182 | [HN Thread](https://news.ycombinator.com/item?id=51039008) |
-| **6** | [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/) | ⭐ 66 | 💬 14 | [HN Thread](https://news.ycombinator.com/item?id=51042528) |
-| **7** | [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records) | ⭐ 165 | 💬 66 | [HN Thread](https://news.ycombinator.com/item?id=51040075) |
-| **8** | [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) | ⭐ 612 | 💬 974 | [HN Thread](https://news.ycombinator.com/item?id=51036098) |
-| **9** | [The hard problem of consciousness doesn't correlate with anything](https://www.astralcodexten.com/p/the-hard-problem-of-consciousness) | ⭐ 134 | 💬 218 | [HN Thread](https://news.ycombinator.com/item?id=51030842) |
-| **10** | [Show HN: Say Sans – see how English sounds](https://adam.am/saysans/) | ⭐ 139 | 💬 80 | [HN Thread](https://news.ycombinator.com/item?id=51028540) |
+| **1** | [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/) | ⭐ 59 | 💬 12 | [HN Thread](https://news.ycombinator.com/item?id=51049178) |
+| **2** | [The Grug Brained Developer](https://grugbrain.dev/) | ⭐ 16 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=51049398) |
+| **3** | [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) | ⭐ 1730 | 💬 616 | [HN Thread](https://news.ycombinator.com/item?id=51027595) |
+| **4** | [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847) | ⭐ 145 | 💬 47 | [HN Thread](https://news.ycombinator.com/item?id=51048937) |
+| **5** | [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208) | ⭐ 40 | 💬 7 | [HN Thread](https://news.ycombinator.com/item?id=51048325) |
+| **6** | [Show HN: Open-source Pixel Art games harness](https://pixelart.studio/) | ⭐ 38 | 💬 21 | [HN Thread](https://news.ycombinator.com/item?id=51048456) |
+| **7** | [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671) | ⭐ 990 | 💬 312 | [HN Thread](https://news.ycombinator.com/item?id=51046440) |
+| **8** | [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) | ⭐ 1234 | 💬 166 | [HN Thread](https://news.ycombinator.com/item?id=50991550) |
+| **9** | [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) | ⭐ 618 | 💬 235 | [HN Thread](https://news.ycombinator.com/item?id=51041924) |
+| **10** | [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/) | ⭐ 220 | 💬 79 | [HN Thread](https://news.ycombinator.com/item?id=51045612) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-25](archive/2026-12-25.md)
 - 📅 [2026-12-24](archive/2026-12-24.md)
 - 📅 [2026-12-23](archive/2026-12-23.md)
 - 📅 [2026-12-21](archive/2026-12-21.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-12-09](archive/2026-12-09.md)
 - 📅 [2026-12-08](archive/2026-12-08.md)
 - 📅 [2026-12-07](archive/2026-12-07.md)
-- 📅 [2026-12-06](archive/2026-12-06.md)
 
-*... and [99 older editions in the archive folder](archive/)*
+*... and [100 older editions in the archive folder](archive/)*
 
 ---
 
