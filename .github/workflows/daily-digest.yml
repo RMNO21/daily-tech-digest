@@ -2,8 +2,8 @@ name: Daily Tech Digest
 
 on:
   schedule:
-    # Runs hourly to process dynamic daily sync schedule
-    - cron: '17 * * * *'
+    # Runs twice hourly to process dynamic daily sync schedule
+    - cron: '17,47 * * * *'
   workflow_dispatch:
 
 permissions:
