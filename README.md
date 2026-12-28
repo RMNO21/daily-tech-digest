@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/) | ⭐ 68 | 💬 5 | [HN Thread](https://news.ycombinator.com/item?id=51071146) |
-| **2** | [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) | ⭐ 1002 | 💬 398 | [HN Thread](https://news.ycombinator.com/item?id=51062875) |
-| **3** | [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) | ⭐ 257 | 💬 13 | [HN Thread](https://news.ycombinator.com/item?id=51065904) |
-| **4** | [Stryker – What is mutation testing?](https://stryker-mutator.io/docs/) | ⭐ 33 | 💬 12 | [HN Thread](https://news.ycombinator.com/item?id=51071138) |
-| **5** | [Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and) | ⭐ 83 | 💬 85 | [HN Thread](https://news.ycombinator.com/item?id=51070087) |
-| **6** | [Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/) | ⭐ 52 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=51033495) |
-| **7** | [Dither is a programming language for creative coding](https://dither-lang.netlify.app/) | ⭐ 73 | 💬 10 | [HN Thread](https://news.ycombinator.com/item?id=51070142) |
-| **8** | [You Can't Force People to Fix Things: An Interview with Colin Percival](https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/) | ⭐ 29 | 💬 8 | [HN Thread](https://news.ycombinator.com/item?id=51035138) |
-| **9** | [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) | ⭐ 31 | 💬 11 | [HN Thread](https://news.ycombinator.com/item?id=51070459) |
-| **10** | [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/) | ⭐ 52 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=51070392) |
+| **1** | [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) | ⭐ 161 | 💬 82 | [HN Thread](https://news.ycombinator.com/item?id=51093501) |
+| **2** | [Time to DeClaude](https://de-claude.net/) | ⭐ 100 | 💬 20 | [HN Thread](https://news.ycombinator.com/item?id=51093837) |
+| **3** | [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) | ⭐ 67 | 💬 11 | [HN Thread](https://news.ycombinator.com/item?id=51093851) |
+| **4** | [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) | ⭐ 117 | 💬 22 | [HN Thread](https://news.ycombinator.com/item?id=51092981) |
+| **5** | [Claymation with Three.js](https://github.com/fournarin/claymation) | ⭐ 439 | 💬 82 | [HN Thread](https://news.ycombinator.com/item?id=51090336) |
+| **6** | [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) | ⭐ 301 | 💬 69 | [HN Thread](https://news.ycombinator.com/item?id=51090466) |
+| **7** | [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation) | ⭐ 21 | 💬 1 | [HN Thread](https://news.ycombinator.com/item?id=51093891) |
+| **8** | [OpenSSH 10.7](https://www.openssh.org/releasenotes.html) | ⭐ 448 | 💬 114 | [HN Thread](https://news.ycombinator.com/item?id=51087429) |
+| **9** | [Mosquito biting preferences at a large music festival](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875) | ⭐ 37 | 💬 26 | [HN Thread](https://news.ycombinator.com/item?id=51092939) |
+| **10** | [Old cRPGs on a Cheap Plastic Handheld](https://max.engineer/miyoo-flip-crpgs) | ⭐ 27 | 💬 15 | [HN Thread](https://news.ycombinator.com/item?id=51093092) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-28](archive/2026-12-28.md)
 - 📅 [2026-12-27](archive/2026-12-27.md)
 - 📅 [2026-12-25](archive/2026-12-25.md)
 - 📅 [2026-12-24](archive/2026-12-24.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-12-12](archive/2026-12-12.md)
 - 📅 [2026-12-10](archive/2026-12-10.md)
 - 📅 [2026-12-09](archive/2026-12-09.md)
-- 📅 [2026-12-08](archive/2026-12-08.md)
 
-*... and [101 older editions in the archive folder](archive/)*
+*... and [102 older editions in the archive folder](archive/)*
 
 ---
 
