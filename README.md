@@ -24,16 +24,16 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | ⭐ 637 | 💬 260 | [HN Thread](https://news.ycombinator.com/item?id=51133672) |
-| **2** | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) | ⭐ 1128 | 💬 401 | [HN Thread](https://news.ycombinator.com/item?id=51130170) |
-| **3** | [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html) | ⭐ 37 | 💬 1 | [HN Thread](https://news.ycombinator.com/item?id=51135159) |
-| **4** | [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog) | ⭐ 13 | 💬 1 | [HN Thread](https://news.ycombinator.com/item?id=51135759) |
-| **5** | [Niri 26.12 Released](https://lwn.net/Articles/1117144/) | ⭐ 92 | 💬 41 | [HN Thread](https://news.ycombinator.com/item?id=51133629) |
-| **6** | [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/) | ⭐ 54 | 💬 22 | [HN Thread](https://news.ycombinator.com/item?id=51103500) |
-| **7** | [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) | ⭐ 175 | 💬 31 | [HN Thread](https://news.ycombinator.com/item?id=51131787) |
-| **8** | [9,502 programming languages in one self-reproducing loop](https://ghuntley.com/quine/) | ⭐ 103 | 💬 67 | [HN Thread](https://news.ycombinator.com/item?id=51132740) |
-| **9** | [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) | ⭐ 473 | 💬 168 | [HN Thread](https://news.ycombinator.com/item?id=51130763) |
-| **10** | ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) | ⭐ 120 | 💬 80 | [HN Thread](https://news.ycombinator.com/item?id=51132881) |
+| **1** | [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) | ⭐ 384 | 💬 81 | [HN Thread](https://news.ycombinator.com/item?id=51136885) |
+| **2** | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) | ⭐ 522 | 💬 515 | [HN Thread](https://news.ycombinator.com/item?id=51134890) |
+| **3** | [Open Problems in History](https://historyproblems.com/about) | ⭐ 15 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=51139625) |
+| **4** | [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) | ⭐ 30 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=51139415) |
+| **5** | [Grok 5](https://spacexsi.com/news/grok-5) | ⭐ 436 | 💬 316 | [HN Thread](https://news.ycombinator.com/item?id=51138528) |
+| **6** | [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | ⭐ 1227 | 💬 431 | [HN Thread](https://news.ycombinator.com/item?id=51133672) |
+| **7** | [Open Source is Not Nough: Doug Moen on Curv and STEPS](https://alexalejandre.com/interviews/doug-moen/) | ⭐ 10 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=51134572) |
+| **8** | [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf) | ⭐ 37 | 💬 7 | [HN Thread](https://news.ycombinator.com/item?id=51138194) |
+| **9** | [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html) | ⭐ 135 | 💬 37 | [HN Thread](https://news.ycombinator.com/item?id=51135159) |
+| **10** | [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/) | ⭐ 73 | 💬 11 | [HN Thread](https://news.ycombinator.com/item?id=51137522) |
 
 ---
 
