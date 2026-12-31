@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) | ⭐ 1008 | 💬 416 | [HN Thread](https://news.ycombinator.com/item?id=51109070) |
-| **2** | [France's National Assembly website defaced](https://www.assemblee-nationale.fr/) | ⭐ 111 | 💬 20 | [HN Thread](https://news.ycombinator.com/item?id=51114179) |
-| **3** | [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) | ⭐ 496 | 💬 354 | [HN Thread](https://news.ycombinator.com/item?id=51109767) |
-| **4** | [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) | ⭐ 17 | 💬 2 | [HN Thread](https://news.ycombinator.com/item?id=51115249) |
-| **5** | [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) | ⭐ 239 | 💬 23 | [HN Thread](https://news.ycombinator.com/item?id=51111927) |
-| **6** | [Europe's Electricity, Live](https://380kv.eu/) | ⭐ 673 | 💬 281 | [HN Thread](https://news.ycombinator.com/item?id=51106419) |
-| **7** | [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c) | ⭐ 273 | 💬 34 | [HN Thread](https://news.ycombinator.com/item?id=51106581) |
-| **8** | [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) | ⭐ 193 | 💬 82 | [HN Thread](https://news.ycombinator.com/item?id=51114459) |
-| **9** | [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers) | ⭐ 225 | 💬 120 | [HN Thread](https://news.ycombinator.com/item?id=51105149) |
-| **10** | [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/) | ⭐ 482 | 💬 336 | [HN Thread](https://news.ycombinator.com/item?id=51110905) |
+| **1** | [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | ⭐ 637 | 💬 260 | [HN Thread](https://news.ycombinator.com/item?id=51133672) |
+| **2** | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) | ⭐ 1128 | 💬 401 | [HN Thread](https://news.ycombinator.com/item?id=51130170) |
+| **3** | [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html) | ⭐ 37 | 💬 1 | [HN Thread](https://news.ycombinator.com/item?id=51135159) |
+| **4** | [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog) | ⭐ 13 | 💬 1 | [HN Thread](https://news.ycombinator.com/item?id=51135759) |
+| **5** | [Niri 26.12 Released](https://lwn.net/Articles/1117144/) | ⭐ 92 | 💬 41 | [HN Thread](https://news.ycombinator.com/item?id=51133629) |
+| **6** | [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/) | ⭐ 54 | 💬 22 | [HN Thread](https://news.ycombinator.com/item?id=51103500) |
+| **7** | [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) | ⭐ 175 | 💬 31 | [HN Thread](https://news.ycombinator.com/item?id=51131787) |
+| **8** | [9,502 programming languages in one self-reproducing loop](https://ghuntley.com/quine/) | ⭐ 103 | 💬 67 | [HN Thread](https://news.ycombinator.com/item?id=51132740) |
+| **9** | [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) | ⭐ 473 | 💬 168 | [HN Thread](https://news.ycombinator.com/item?id=51130763) |
+| **10** | ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) | ⭐ 120 | 💬 80 | [HN Thread](https://news.ycombinator.com/item?id=51132881) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2026-12-31](archive/2026-12-31.md)
 - 📅 [2026-12-30](archive/2026-12-30.md)
 - 📅 [2026-12-29](archive/2026-12-29.md)
 - 📅 [2026-12-28](archive/2026-12-28.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-12-16](archive/2026-12-16.md)
 - 📅 [2026-12-14](archive/2026-12-14.md)
 - 📅 [2026-12-13](archive/2026-12-13.md)
-- 📅 [2026-12-12](archive/2026-12-12.md)
 
-*... and [104 older editions in the archive folder](archive/)*
+*... and [105 older editions in the archive folder](archive/)*
 
 ---
 
