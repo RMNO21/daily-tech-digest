@@ -24,21 +24,22 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 
 | # | Story | Points | Comments | Discussion |
 |:---:|:---|:---:|:---:|:---:|
-| **1** | [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) | ⭐ 384 | 💬 81 | [HN Thread](https://news.ycombinator.com/item?id=51136885) |
-| **2** | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) | ⭐ 522 | 💬 515 | [HN Thread](https://news.ycombinator.com/item?id=51134890) |
-| **3** | [Open Problems in History](https://historyproblems.com/about) | ⭐ 15 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=51139625) |
-| **4** | [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) | ⭐ 30 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=51139415) |
-| **5** | [Grok 5](https://spacexsi.com/news/grok-5) | ⭐ 436 | 💬 316 | [HN Thread](https://news.ycombinator.com/item?id=51138528) |
-| **6** | [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | ⭐ 1227 | 💬 431 | [HN Thread](https://news.ycombinator.com/item?id=51133672) |
-| **7** | [Open Source is Not Nough: Doug Moen on Curv and STEPS](https://alexalejandre.com/interviews/doug-moen/) | ⭐ 10 | 💬 0 | [HN Thread](https://news.ycombinator.com/item?id=51134572) |
-| **8** | [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf) | ⭐ 37 | 💬 7 | [HN Thread](https://news.ycombinator.com/item?id=51138194) |
-| **9** | [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html) | ⭐ 135 | 💬 37 | [HN Thread](https://news.ycombinator.com/item?id=51135159) |
-| **10** | [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/) | ⭐ 73 | 💬 11 | [HN Thread](https://news.ycombinator.com/item?id=51137522) |
+| **1** | [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) | ⭐ 296 | 💬 106 | [HN Thread](https://news.ycombinator.com/item?id=51148915) |
+| **2** | [OoOpsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array) | ⭐ 132 | 💬 23 | [HN Thread](https://news.ycombinator.com/item?id=51150192) |
+| **3** | [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/) | ⭐ 697 | 💬 147 | [HN Thread](https://news.ycombinator.com/item?id=51146184) |
+| **4** | [What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/) | ⭐ 212 | 💬 232 | [HN Thread](https://news.ycombinator.com/item?id=51147917) |
+| **5** | [Tell HN: Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413) | ⭐ 86 | 💬 18 | [HN Thread](https://news.ycombinator.com/item?id=51150413) |
+| **6** | [Chongqing on Cyberpunk 35mm](https://shellzine.net/chongqing-on-cyberpunk-35mm/) | ⭐ 128 | 💬 23 | [HN Thread](https://news.ycombinator.com/item?id=51148479) |
+| **7** | [Newer Claude seems more willing to implement user tracking](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking) | ⭐ 134 | 💬 38 | [HN Thread](https://news.ycombinator.com/item?id=51148557) |
+| **8** | [The Bell: A Muon Detecting Christmas Ornament](https://github.com/idlehandsdev/the-bell) | ⭐ 63 | 💬 4 | [HN Thread](https://news.ycombinator.com/item?id=51111830) |
+| **9** | [Public Domain Day 2027 in Literature](https://standardebooks.org/blog/public-domain-day-2027) | ⭐ 128 | 💬 26 | [HN Thread](https://news.ycombinator.com/item?id=51147592) |
+| **10** | [Ask HN: What career will you switch to when AI replaces developers?](https://news.ycombinator.com/item?id=51146328) | ⭐ 178 | 💬 403 | [HN Thread](https://news.ycombinator.com/item?id=51146328) |
 
 ---
 
 ## 🗄️ News Archive
 
+- 📅 [2027-01-01](archive/2027-01-01.md)
 - 📅 [2026-12-31](archive/2026-12-31.md)
 - 📅 [2026-12-30](archive/2026-12-30.md)
 - 📅 [2026-12-29](archive/2026-12-29.md)
@@ -52,9 +53,8 @@ Keeping up with fast-moving tech and AI news means constantly checking feeds and
 - 📅 [2026-12-17](archive/2026-12-17.md)
 - 📅 [2026-12-16](archive/2026-12-16.md)
 - 📅 [2026-12-14](archive/2026-12-14.md)
-- 📅 [2026-12-13](archive/2026-12-13.md)
 
-*... and [105 older editions in the archive folder](archive/)*
+*... and [106 older editions in the archive folder](archive/)*
 
 ---
 
